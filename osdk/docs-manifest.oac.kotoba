@@ -1,0 +1,768 @@
+; Markdown Documentation OaC Manifest for kotoba-lang/kami-engine
+; Metadata + SHA-256 index only (full-text-held: false, ADR-0093 safe).
+
+(ontology kotoba.lang.kamiengineontology.docs
+  (:version 1)
+  (:schema-version "kotoba/oac/v1")
+  (:authority "kotoba-lang/kami-engine")
+  (:imports ["lang/ontology-as-code.kotoba" "west-manifest/docs/process-cycle/ontology/oac/governance-core.kotoba"])
+  (:md-count 126)
+  (:full-text-held false)
+
+  (instance :gov/DocumentationArtifact :md/doc-1
+    (:md/path "90-docs/adr/0032-gltf-asset-extension-decoders.md")
+    (:md/role :adr)
+    (:md/bytes 5253)
+    (:md/sha256 "66a2760900f796aadfcaeda64c6d71876074625e7909db7900f167de4c142a41"))
+
+  (instance :gov/DocumentationArtifact :md/doc-2
+    (:md/path "90-docs/adr/0033-kami-genesis-isaacsim-core-api-surface.md")
+    (:md/role :adr)
+    (:md/bytes 4465)
+    (:md/sha256 "766b7a55acc647d76195ea25dfeb8f658a8148aae5db203d416c2cae322c92bc"))
+
+  (instance :gov/DocumentationArtifact :md/doc-3
+    (:md/path "90-docs/adr/0034-isaac-compat-stack-maturation.md")
+    (:md/role :adr)
+    (:md/bytes 5534)
+    (:md/sha256 "6cdf0dd0205b38ab202d42932ba979a911dde0a59ae811cea7e404e34aac77e6"))
+
+  (instance :gov/DocumentationArtifact :md/doc-4
+    (:md/path "90-docs/adr/0035-kami-clj-clojure-wasm-game-scripting.md")
+    (:md/role :adr)
+    (:md/bytes 12250)
+    (:md/sha256 "a9ac75f4af72fcdeb187f3e29988339060c577cfab179ecdae34fa9c2b42bc00"))
+
+  (instance :gov/DocumentationArtifact :md/doc-5
+    (:md/path "90-docs/adr/0036-kami-engine-sdk-clj-datomic-webgpu.md")
+    (:md/role :adr)
+    (:md/bytes 5941)
+    (:md/sha256 "bb7400a12ca958beb5c8002f9afd0b19ef4f0050ae67f7d81bdb951a80a79c1d"))
+
+  (instance :gov/DocumentationArtifact :md/doc-6
+    (:md/path "90-docs/adr/0037-kami-cross-platform-packaging-ios-android-console.md")
+    (:md/role :adr)
+    (:md/bytes 21780)
+    (:md/sha256 "dca07054b8f79237386ac33ecd22ad29a41b5778ea8f174a633e007d586f2b11"))
+
+  (instance :gov/DocumentationArtifact :md/doc-7
+    (:md/path "90-docs/adr/0037-kami-groot-foundation-policy-compat-surface.md")
+    (:md/role :adr)
+    (:md/bytes 6479)
+    (:md/sha256 "545c349b095d03d27e3dcd24d026eeb157c0e8e89e6dce3d2a0b5591d16bba05"))
+
+  (instance :gov/DocumentationArtifact :md/doc-8
+    (:md/path "90-docs/adr/0038-kami-cosmos-world-model-compat-roadmap.md")
+    (:md/role :adr)
+    (:md/bytes 3377)
+    (:md/sha256 "f625d7e916953bc7334e4bb35378d844dbdd84371e282f2ba166f359021f72d3"))
+
+  (instance :gov/DocumentationArtifact :md/doc-9
+    (:md/path "90-docs/adr/0038-kami-game-architecture-rust-base-clj-datomic-game-layer.md")
+    (:md/role :adr)
+    (:md/bytes 9232)
+    (:md/sha256 "6fec8276b0ba48756c7893aa3dba467fe8b55f3c2e7981674569f43202efb81f"))
+
+  (instance :gov/DocumentationArtifact :md/doc-10
+    (:md/path "90-docs/adr/0039-kototama-and-render-ir-single-entry.md")
+    (:md/role :adr)
+    (:md/bytes 3028)
+    (:md/sha256 "e927604562ba03f781688c41c02a41d7d85c08ddf6f7b2e28149c31a88298e55"))
+
+  (instance :gov/DocumentationArtifact :md/doc-11
+    (:md/path "90-docs/adr/0040-everything-describable-is-edn-datomic.md")
+    (:md/role :adr)
+    (:md/bytes 4009)
+    (:md/sha256 "bd5fbed5182c82fe79c2d165a74551b3d1e1bf9c71ab9f4dbbe0929343c95cd0"))
+
+  (instance :gov/DocumentationArtifact :md/doc-12
+    (:md/path "90-docs/adr/0041-play3d-adopts-kami-webgpu-rs.md")
+    (:md/role :adr)
+    (:md/bytes 2614)
+    (:md/sha256 "d1c60a176dbb870a87c550eec23db8c8240645c0f80068a2915749f669ec8b92"))
+
+  (instance :gov/DocumentationArtifact :md/doc-13
+    (:md/path "90-docs/adr/0042-cross-platform-clj-edn-everywhere.md")
+    (:md/role :adr)
+    (:md/bytes 5175)
+    (:md/sha256 "1bcd77c3264a30c1fe0d60fa0312aac4ce7c435afc8103c1cc1507f2b876a124"))
+
+  (instance :gov/DocumentationArtifact :md/doc-14
+    (:md/path "90-docs/adr/0043-vrm-dance-scene-clj-edn.md")
+    (:md/role :adr)
+    (:md/bytes 8480)
+    (:md/sha256 "68cb36e8b25b25cf2e9d424b3a1f4f87a93d32989f744d54f3d6443fcb46a1b1"))
+
+  (instance :gov/DocumentationArtifact :md/doc-15
+    (:md/path "90-docs/adr/0044-edn-render-ir-threejs-vrm-parity.md")
+    (:md/role :adr)
+    (:md/bytes 16448)
+    (:md/sha256 "bae278d5303731e9eb39cc2d2b803d68262901a6d00d089359332dffd75eaaca"))
+
+  (instance :gov/DocumentationArtifact :md/doc-16
+    (:md/path "90-docs/adr/0045-kami-rt-binaural-edn-data-driven-backend-delegation.md")
+    (:md/role :adr)
+    (:md/bytes 8506)
+    (:md/sha256 "0f6d1322d87e99bec9ad21c87c55a9b956bcfae8b4b513c14c0d79ad9d621917"))
+
+  (instance :gov/DocumentationArtifact :md/doc-17
+    (:md/path "90-docs/adr/0045-live2d-2d-avatar-clj-edn.md")
+    (:md/role :adr)
+    (:md/bytes 4449)
+    (:md/sha256 "81e9090d4d5cf8a81b0d6bf6ca2d1a0642068a23cc0c5aac3a10fb17a5a351cd"))
+
+  (instance :gov/DocumentationArtifact :md/doc-18
+    (:md/path "90-docs/adr/0046-scene-data-crates-presets-as-parity-tested-edn.md")
+    (:md/role :adr)
+    (:md/bytes 8980)
+    (:md/sha256 "333b01d558d9018f0bbfa7a3cd7c372c9c1559c74277fc025d28291f7d616497"))
+
+  (instance :gov/DocumentationArtifact :md/doc-19
+    (:md/path "90-docs/adr/0047-real-vrm-offscreen-render-reference.md")
+    (:md/role :adr)
+    (:md/bytes 2965)
+    (:md/sha256 "74bf7a5c92fe6aabf1b1ec195c061ebd75c03751bfbe9b2ec1ecd5ed7d8a17a6"))
+
+  (instance :gov/DocumentationArtifact :md/doc-20
+    (:md/path "90-docs/adr/0048-global-format-standards-kotoba-clj-wasm-no-rust.md")
+    (:md/role :adr)
+    (:md/bytes 20355)
+    (:md/sha256 "eaf3b46aa3d06bfff34e49c3b239ceb8068d4a1ed9cc463285d488fe86e39350"))
+
+  (instance :gov/DocumentationArtifact :md/doc-21
+    (:md/path "90-docs/adr/0049-kami-engine-one-monorepo-packages.md")
+    (:md/role :adr)
+    (:md/bytes 2745)
+    (:md/sha256 "af63f89a539873933ec5245e18ab92a41284752e7ea25149970dfdaaadd933a1"))
+
+  (instance :gov/DocumentationArtifact :md/doc-22
+    (:md/path "AGENTS.md")
+    (:md/role :doc)
+    (:md/bytes 15257)
+    (:md/sha256 "799dc1bc1e3b06f6cdf8fb47ba00b8cc73bbbd8c895c21b73ef8a593cde3d14c"))
+
+  (instance :gov/DocumentationArtifact :md/doc-23
+    (:md/path "ARCHITECTURE.md")
+    (:md/role :spec)
+    (:md/bytes 10563)
+    (:md/sha256 "e8b3590426e7a169e1d580a2203d9e3a32aa4c17963ad4e338ca5afc0de7d9f0"))
+
+  (instance :gov/DocumentationArtifact :md/doc-24
+    (:md/path "CHARTER-RIDER.md")
+    (:md/role :doc)
+    (:md/bytes 14371)
+    (:md/sha256 "d3ccba3b32cd90934c35d2af2b144fb2ef6295e9068b41330fe740a6388a8550"))
+
+  (instance :gov/DocumentationArtifact :md/doc-25
+    (:md/path "README.md")
+    (:md/role :readme)
+    (:md/bytes 4215)
+    (:md/sha256 "d7fee28a2da73310fad5d396624a4c4ef26e251e0f8f801954440d63af069b3a"))
+
+  (instance :gov/DocumentationArtifact :md/doc-26
+    (:md/path "TESTING.md")
+    (:md/role :doc)
+    (:md/bytes 3676)
+    (:md/sha256 "b4a7a0de3164985730fef07e8b164f3f5fd8c6b091f77854f044917a84cf6d39"))
+
+  (instance :gov/DocumentationArtifact :md/doc-27
+    (:md/path "docs/migration-ledger.md")
+    (:md/role :doc)
+    (:md/bytes 32836)
+    (:md/sha256 "6ef476110dda15d607c2360c1e2b8df6f0e7603bd5013b7b93414387e6730d75"))
+
+  (instance :gov/DocumentationArtifact :md/doc-28
+    (:md/path "docs/port-rewrite-rules.md")
+    (:md/role :doc)
+    (:md/bytes 24628)
+    (:md/sha256 "b27fa87ee61014df163071640f274358d188f9b0533bb7ead30dda65d9ac6814"))
+
+  (instance :gov/DocumentationArtifact :md/doc-29
+    (:md/path "docs/upstream-apis.md")
+    (:md/role :doc)
+    (:md/bytes 35738)
+    (:md/sha256 "a1ffacc4bb9293f6a0e6df0bd31f55ce3d43f96b5164a574ecef4bf6bd572647"))
+
+  (instance :gov/DocumentationArtifact :md/doc-30
+    (:md/path "fixtures/cartpole/README.md")
+    (:md/role :readme)
+    (:md/bytes 2483)
+    (:md/sha256 "7d177a3c064c5f24920a46b7c750b251d617a5f78d0388bd32f96f29739150f6"))
+
+  (instance :gov/DocumentationArtifact :md/doc-31
+    (:md/path "hermes/README.md")
+    (:md/role :readme)
+    (:md/bytes 1212)
+    (:md/sha256 "08b1a350acc585413ac70023b8487cf0622dfe7543dd9ae4cfec263a02d95fa3"))
+
+  (instance :gov/DocumentationArtifact :md/doc-32
+    (:md/path "hermes/profiles/itonami-anatomy-fascia/SOUL.md")
+    (:md/role :doc)
+    (:md/bytes 2993)
+    (:md/sha256 "c8992068c256a60847d7296e574cb59630f2ed7ce48503cde8ac3f3585961c4c"))
+
+  (instance :gov/DocumentationArtifact :md/doc-33
+    (:md/path "kami-clj-play/games/waves/README.md")
+    (:md/role :readme)
+    (:md/bytes 668)
+    (:md/sha256 "f6561c47d5ed8fcb7226853423c02be18aac4b96a82de0c3789cfbc7833c4a91"))
+
+  (instance :gov/DocumentationArtifact :md/doc-34
+    (:md/path "kami-clj-play3d/games/dance/README.md")
+    (:md/role :readme)
+    (:md/bytes 6522)
+    (:md/sha256 "6acdc947c1e16727ebe84fbf72d9197dd5a0e64345c490dd341a2e8890af66d2"))
+
+  (instance :gov/DocumentationArtifact :md/doc-35
+    (:md/path "kami-clj-play3d/games/dance/models/README.md")
+    (:md/role :readme)
+    (:md/bytes 237)
+    (:md/sha256 "cb842b88dee285450b985bc93bc654546b38035fa86799ec96fa9ce1f005dbf9"))
+
+  (instance :gov/DocumentationArtifact :md/doc-36
+    (:md/path "kami-clj-play3d/games/royale-tps/README.md")
+    (:md/role :readme)
+    (:md/bytes 4567)
+    (:md/sha256 "f9da0fdb3b9d4e7d7bd08e06b5065570ebe6ef4d2ea72fb75af259698669175f"))
+
+  (instance :gov/DocumentationArtifact :md/doc-37
+    (:md/path "kami-engine-guest/README.md")
+    (:md/role :readme)
+    (:md/bytes 347)
+    (:md/sha256 "cd4c37f88670b8bd9ba39ff53a8ec57b4713c0bb7e9f18a08d256ffe1b3962dd"))
+
+  (instance :gov/DocumentationArtifact :md/doc-38
+    (:md/path "kami-gameplay/README.md")
+    (:md/role :readme)
+    (:md/bytes 9137)
+    (:md/sha256 "7c41b6424682c6aa8ae4ac5e3d8c8c86b3ce811df6b5b63849f3ccbe48c6c512"))
+
+  (instance :gov/DocumentationArtifact :md/doc-39
+    (:md/path "kami-gameplay/WORLD3D.md")
+    (:md/role :doc)
+    (:md/bytes 5141)
+    (:md/sha256 "0d106fc16e9cfc5061454f51d1b3c6963a961421363c2b8dbe139eb17f1b49bd"))
+
+  (instance :gov/DocumentationArtifact :md/doc-40
+    (:md/path "kami-live/README.md")
+    (:md/role :readme)
+    (:md/bytes 8007)
+    (:md/sha256 "ab35bed5b4446de69cb8c645403567f3ca784d0fc341e845836a6fb281494620"))
+
+  (instance :gov/DocumentationArtifact :md/doc-41
+    (:md/path "kami-mangaka-expression-clj/README.md")
+    (:md/role :readme)
+    (:md/bytes 296)
+    (:md/sha256 "39e2d8457258ea93a1c1ac991e1f0c65d5c97de2c39462e9b559dd97aec8db0c"))
+
+  (instance :gov/DocumentationArtifact :md/doc-42
+    (:md/path "kami-mangaka-page-clj/README.md")
+    (:md/role :readme)
+    (:md/bytes 377)
+    (:md/sha256 "6b52ec495e0f790f3428966827651d828830448cf3f7c210e4f56d4f7428bad3"))
+
+  (instance :gov/DocumentationArtifact :md/doc-43
+    (:md/path "kami-mangaka-render-clj/README.md")
+    (:md/role :readme)
+    (:md/bytes 389)
+    (:md/sha256 "caabcf38984a2f9197949da1344b46238b0f83040f8dd64304655f091f74fc02"))
+
+  (instance :gov/DocumentationArtifact :md/doc-44
+    (:md/path "kami-mangaka-text-clj/README.md")
+    (:md/role :readme)
+    (:md/bytes 377)
+    (:md/sha256 "faa1922653d9ad571f2a7121255792ef70e97d1d7e7d66be5a84e14a7b864875"))
+
+  (instance :gov/DocumentationArtifact :md/doc-45
+    (:md/path "kami-physics/README.md")
+    (:md/role :readme)
+    (:md/bytes 478)
+    (:md/sha256 "8de672ef6dab0be7f574b102cd39c686b43b293fc54bbd9c6403fd8aad8dd0bf"))
+
+  (instance :gov/DocumentationArtifact :md/doc-46
+    (:md/path "kami-render/README.md")
+    (:md/role :readme)
+    (:md/bytes 20536)
+    (:md/sha256 "cdf9864b8980dca9883874ee31d03e48217ea51306a861c9eba2cf5b9b9dbc23"))
+
+  (instance :gov/DocumentationArtifact :md/doc-47
+    (:md/path "kami-ui-sdk/README.md")
+    (:md/role :readme)
+    (:md/bytes 628)
+    (:md/sha256 "63db54e5a802bb79f7261693c214c92bb2bcea797229b772d06e923ee297a4b0"))
+
+  (instance :gov/DocumentationArtifact :md/doc-48
+    (:md/path "kami-web/README.md")
+    (:md/role :readme)
+    (:md/bytes 463)
+    (:md/sha256 "0e8472427f6c1f8df7936a8fbacd1344e5d2c12b31f0daee9f87d8ff20056e29"))
+
+  (instance :gov/DocumentationArtifact :md/doc-49
+    (:md/path "packages/README.md")
+    (:md/role :readme)
+    (:md/bytes 11465)
+    (:md/sha256 "4be6b461059439fe21036abf1e0dad8ce0ec850f4ea0d81d6daada60ae30b1a7"))
+
+  (instance :gov/DocumentationArtifact :md/doc-50
+    (:md/path "packages/host/CHANGELOG.md")
+    (:md/role :doc)
+    (:md/bytes 1838)
+    (:md/sha256 "fbefbc07e306e57823b76fa39fb36459f275b0c3e0031084eb646290e60cc31b"))
+
+  (instance :gov/DocumentationArtifact :md/doc-51
+    (:md/path "packages/host/README.md")
+    (:md/role :readme)
+    (:md/bytes 437)
+    (:md/sha256 "dec399ca2d30a746697e3aa3240a5b55e9905fba57112d9f8447571f98e8a276"))
+
+  (instance :gov/DocumentationArtifact :md/doc-52
+    (:md/path "packages/kami-app-amenominaka/README.md")
+    (:md/role :readme)
+    (:md/bytes 26100)
+    (:md/sha256 "0f5d1203bc349a2604cb61d1bd58ffd8a4225721c9d82619767ced5ef0a55f01"))
+
+  (instance :gov/DocumentationArtifact :md/doc-53
+    (:md/path "packages/kami-app-animator/README.md")
+    (:md/role :readme)
+    (:md/bytes 200)
+    (:md/sha256 "445e30f63923659b7dde8a6e377f761538572d1b040836a594f8ab7a76105168"))
+
+  (instance :gov/DocumentationArtifact :md/doc-54
+    (:md/path "packages/kami-app-bim-editor/README.md")
+    (:md/role :readme)
+    (:md/bytes 6405)
+    (:md/sha256 "8553ba39fd94cd53a12347a8510a7f1ac6d9eb960c9ff5c62bac73a922a7f9d7"))
+
+  (instance :gov/DocumentationArtifact :md/doc-55
+    (:md/path "packages/kami-app-cad/README.md")
+    (:md/role :readme)
+    (:md/bytes 3920)
+    (:md/sha256 "ff1a9b6de0fa912c7905cbe8ccfa5bb430a74562d1415b8e1c66c6bb3b6a6d77"))
+
+  (instance :gov/DocumentationArtifact :md/doc-56
+    (:md/path "packages/kami-app-cad/hermes/README.md")
+    (:md/role :readme)
+    (:md/bytes 1177)
+    (:md/sha256 "6f291c982fd8d4cb535f07b6da9f67cd8543a72d0c99d8425e9d84f63bfad09e"))
+
+  (instance :gov/DocumentationArtifact :md/doc-57
+    (:md/path "packages/kami-app-cad/hermes/profiles/cad-app-maint/SOUL.md")
+    (:md/role :doc)
+    (:md/bytes 1809)
+    (:md/sha256 "35f1c981bfe00e440f5fc0bbaf4e8523f8e6de70b833ed9416b53960bc59a118"))
+
+  (instance :gov/DocumentationArtifact :md/doc-58
+    (:md/path "packages/kami-app-car-sim/README.md")
+    (:md/role :readme)
+    (:md/bytes 4551)
+    (:md/sha256 "26db213b9ffde61db2f6722337b5ad4944103174a6f20206c3f6e8e371bbf85c"))
+
+  (instance :gov/DocumentationArtifact :md/doc-59
+    (:md/path "packages/kami-app-character-creator/README.md")
+    (:md/role :readme)
+    (:md/bytes 4586)
+    (:md/sha256 "4412a2e999553129204c8a036ed3f4d6900c276a8cdf8b03306ff9010fea3197"))
+
+  (instance :gov/DocumentationArtifact :md/doc-60
+    (:md/path "packages/kami-app-fixtures/README.md")
+    (:md/role :readme)
+    (:md/bytes 250)
+    (:md/sha256 "78e68ecf4cbd5e5793a3afab9164cfb295d34786375472ea54c32b9fd8997131"))
+
+  (instance :gov/DocumentationArtifact :md/doc-61
+    (:md/path "packages/kami-app-fixtures/resources/kami/app/kami-clj-play/games/waves/README.md")
+    (:md/role :readme)
+    (:md/bytes 667)
+    (:md/sha256 "2e227f68ff4d0cead7962c25115fb28015986497cefd4256bce2be230749e1ff"))
+
+  (instance :gov/DocumentationArtifact :md/doc-62
+    (:md/path "packages/kami-app-fixtures/resources/kami/app/kami-clj-play3d/games/dance/README.md")
+    (:md/role :readme)
+    (:md/bytes 6522)
+    (:md/sha256 "6acdc947c1e16727ebe84fbf72d9197dd5a0e64345c490dd341a2e8890af66d2"))
+
+  (instance :gov/DocumentationArtifact :md/doc-63
+    (:md/path "packages/kami-app-fixtures/resources/kami/app/kami-clj-play3d/games/dance/models/README.md")
+    (:md/role :readme)
+    (:md/bytes 237)
+    (:md/sha256 "cb842b88dee285450b985bc93bc654546b38035fa86799ec96fa9ce1f005dbf9"))
+
+  (instance :gov/DocumentationArtifact :md/doc-64
+    (:md/path "packages/kami-app-hygaccess-plant/README.md")
+    (:md/role :readme)
+    (:md/bytes 17196)
+    (:md/sha256 "b100eb03947c67f4d65cd72cf3e2bd2efa05128fb1d5d4e8b4c96f870a7487db"))
+
+  (instance :gov/DocumentationArtifact :md/doc-65
+    (:md/path "packages/kami-app-hygaccess-plant/docs/adr/0001-architecture.md")
+    (:md/role :adr)
+    (:md/bytes 20900)
+    (:md/sha256 "c74e770014b6d60129ff4858e8038dfe142f352dba1bd292588f14a374cf1869"))
+
+  (instance :gov/DocumentationArtifact :md/doc-66
+    (:md/path "packages/kami-app-isekai/README.md")
+    (:md/role :readme)
+    (:md/bytes 6452)
+    (:md/sha256 "268c239ff1de9bfeefddd89c94fded4b741d6eef8465cb83c3075749b3d25a90"))
+
+  (instance :gov/DocumentationArtifact :md/doc-67
+    (:md/path "packages/kami-app-isekai/docs/playtest-coscientist/iteration-01.md")
+    (:md/role :doc)
+    (:md/bytes 5225)
+    (:md/sha256 "d10c8bbc182f4a19e95258f48e57bfcde9c08a4378feb48553a629c2faa219f8"))
+
+  (instance :gov/DocumentationArtifact :md/doc-68
+    (:md/path "packages/kami-app-isekai/docs/playtest-coscientist/iteration-02-categorical-wave.md")
+    (:md/role :doc)
+    (:md/bytes 11039)
+    (:md/sha256 "93523553946f9123f6ba70634f01bf1e06d09aa6aa3146c8630d0ef4ce84333e"))
+
+  (instance :gov/DocumentationArtifact :md/doc-69
+    (:md/path "packages/kami-app-isekai/docs/playtest-coscientist/iteration-03-colors-palette.md")
+    (:md/role :doc)
+    (:md/bytes 13384)
+    (:md/sha256 "437c84bf70398330352f80de969e092f300902546fbda16dbcbb6793fb4cdedf"))
+
+  (instance :gov/DocumentationArtifact :md/doc-70
+    (:md/path "packages/kami-app-isekai/docs/playtest-coscientist/kaizen-persona-baseline.md")
+    (:md/role :doc)
+    (:md/bytes 5635)
+    (:md/sha256 "365a3b020e3bbded8b781f0ba6befac9b85d33deb6f9fb7e02c70fc4f0130c44"))
+
+  (instance :gov/DocumentationArtifact :md/doc-71
+    (:md/path "packages/kami-app-isekai/docs/playtest-coscientist/murakumo-run-01.md")
+    (:md/role :doc)
+    (:md/bytes 2140)
+    (:md/sha256 "87f88c42bdf70694b7b4f129ab9ca6b9c03bf9dd9a2d946aef069dffb4a14977"))
+
+  (instance :gov/DocumentationArtifact :md/doc-72
+    (:md/path "packages/kami-app-isekai/docs/playtest-coscientist/nintendo-bar-baseline.md")
+    (:md/role :doc)
+    (:md/bytes 2214)
+    (:md/sha256 "7c700606a2c21335d1d6faa59e94ee788be82ca4a30312d329f62a0add94c12b"))
+
+  (instance :gov/DocumentationArtifact :md/doc-73
+    (:md/path "packages/kami-app-modeler/README.md")
+    (:md/role :readme)
+    (:md/bytes 1805)
+    (:md/sha256 "4285e44b7f7ed0efaef39db92e681ac7c87447cb78dcc220dbe3650c06f1a18e"))
+
+  (instance :gov/DocumentationArtifact :md/doc-74
+    (:md/path "packages/kami-app-modeler/docs/tutorial.md")
+    (:md/role :doc)
+    (:md/bytes 840)
+    (:md/sha256 "66638e26b6d8b1c96094b665c5d7a6ac8e00950330222a4b3a574f78e19db7c3"))
+
+  (instance :gov/DocumentationArtifact :md/doc-75
+    (:md/path "packages/kami-app-sculpt/README.md")
+    (:md/role :readme)
+    (:md/bytes 4387)
+    (:md/sha256 "f22f58f15ac7a49a62002040ddf78da3f47a1f79085b6f557a32185592822ce2"))
+
+  (instance :gov/DocumentationArtifact :md/doc-76
+    (:md/path "packages/kami-app-sip/README.md")
+    (:md/role :readme)
+    (:md/bytes 9561)
+    (:md/sha256 "b422050a5e4f0bac11455a2947cd46e9cee273990fa7754a10e8ae93a6766673"))
+
+  (instance :gov/DocumentationArtifact :md/doc-77
+    (:md/path "packages/kami-app-sip/docs/ARCHITECTURE.md")
+    (:md/role :spec)
+    (:md/bytes 5542)
+    (:md/sha256 "be38893fe53c025448548218efee081006ec17c533163ef40d7431344416bd1c"))
+
+  (instance :gov/DocumentationArtifact :md/doc-78
+    (:md/path "packages/kami-app-sip/docs/p2-shared-index.md")
+    (:md/role :doc)
+    (:md/bytes 4223)
+    (:md/sha256 "63532b8a18b9a1ad1cecdf272717308fa972851d3aa20569cebd87cb5be0b410"))
+
+  (instance :gov/DocumentationArtifact :md/doc-79
+    (:md/path "packages/kami-app-sip/docs/p3b-data-collection.md")
+    (:md/role :doc)
+    (:md/bytes 3948)
+    (:md/sha256 "f4f79dad06057d66540edc212c4c841ba4e9546051020e76ee6d679d369a5d77"))
+
+  (instance :gov/DocumentationArtifact :md/doc-80
+    (:md/path "packages/kami-app-suji/README.md")
+    (:md/role :readme)
+    (:md/bytes 18799)
+    (:md/sha256 "05ab0781fd6c3ec8232e296dae24fdba9f245fe04c6ae29277a84202cf03cb67"))
+
+  (instance :gov/DocumentationArtifact :md/doc-81
+    (:md/path "packages/kami-app/README.md")
+    (:md/role :readme)
+    (:md/bytes 665)
+    (:md/sha256 "39095e91e4bca20f15aaabe15bf35ba1c01e382c16b6d0f6b91c9cbe22b702fc"))
+
+  (instance :gov/DocumentationArtifact :md/doc-82
+    (:md/path "packages/kami-app/docs/adr/0001-retire-empty-cljc-scaffold.md")
+    (:md/role :adr)
+    (:md/bytes 960)
+    (:md/sha256 "f900708fd676fd147e0825aae2796463b9993de303cb62bf42db4ded6fdd6eab"))
+
+  (instance :gov/DocumentationArtifact :md/doc-83
+    (:md/path "packages/kami-atmosphere-scene/README.md")
+    (:md/role :readme)
+    (:md/bytes 3734)
+    (:md/sha256 "73f46e52658c7109b4209503fa3b3ec847f14cddcd299a823dabba2c66249a8a"))
+
+  (instance :gov/DocumentationArtifact :md/doc-84
+    (:md/path "packages/kami-autodrive-scene/README.md")
+    (:md/role :readme)
+    (:md/bytes 3091)
+    (:md/sha256 "04f391b3f7e005e24e539e6263113215d8628944d656f39399082e2d0931172f"))
+
+  (instance :gov/DocumentationArtifact :md/doc-85
+    (:md/path "packages/kami-cam-scene/README.md")
+    (:md/role :readme)
+    (:md/bytes 3046)
+    (:md/sha256 "17726d14e97b7bfc1afe83c6bbc66cb98be4179842393d5373ef03c49b71142f"))
+
+  (instance :gov/DocumentationArtifact :md/doc-86
+    (:md/path "packages/kami-character-scene/README.md")
+    (:md/role :readme)
+    (:md/bytes 4936)
+    (:md/sha256 "529b982302627604fd26d80147b3708cc4d020d8c18b43d0f90e868f56fc817d"))
+
+  (instance :gov/DocumentationArtifact :md/doc-87
+    (:md/path "packages/kami-contracts/README.md")
+    (:md/role :readme)
+    (:md/bytes 1179)
+    (:md/sha256 "bfb40bdaef05f4af975101457769364feafc7a66a0c4b2a49193acddde597490"))
+
+  (instance :gov/DocumentationArtifact :md/doc-88
+    (:md/path "packages/kami-creative-studio/MATURITY.md")
+    (:md/role :doc)
+    (:md/bytes 1493)
+    (:md/sha256 "bd9b69ae313e2fcde53be4c8be5d2c6bd85c5f57709219a605dbc966aabc5a4d"))
+
+  (instance :gov/DocumentationArtifact :md/doc-89
+    (:md/path "packages/kami-creative-studio/README.md")
+    (:md/role :readme)
+    (:md/bytes 7465)
+    (:md/sha256 "494dfd597d1ee22ca7084395048b62bdfeb08c9b4253748a5d586b0e69011d6d"))
+
+  (instance :gov/DocumentationArtifact :md/doc-90
+    (:md/path "packages/kami-eng-web/README.md")
+    (:md/role :readme)
+    (:md/bytes 3856)
+    (:md/sha256 "585902452317c5c2af5ac02c91bbc142b1d5676bf08d57c82f3155c4d7f2ddc0"))
+
+  (instance :gov/DocumentationArtifact :md/doc-91
+    (:md/path "packages/kami-engine-app-sdk/README.md")
+    (:md/role :readme)
+    (:md/bytes 7359)
+    (:md/sha256 "fb63084b6557123cf1619190f27642a711f44f035b26c38fb8efb8f004ec8992"))
+
+  (instance :gov/DocumentationArtifact :md/doc-92
+    (:md/path "packages/kami-engine-core/README.md")
+    (:md/role :readme)
+    (:md/bytes 903)
+    (:md/sha256 "c1e4a32a8cd974bcfe9f359cfae03d9c685bdecbe1b3b178c599d26d5e17b84d"))
+
+  (instance :gov/DocumentationArtifact :md/doc-93
+    (:md/path "packages/kami-engine-core/docs/adr/0001-retire-empty-cljc-scaffold.md")
+    (:md/role :adr)
+    (:md/bytes 993)
+    (:md/sha256 "63d8efa2c742d25480fe947490be9485930130673cbdb6e004321bc0c608c6ba"))
+
+  (instance :gov/DocumentationArtifact :md/doc-94
+    (:md/path "packages/kami-engine-engine/README.md")
+    (:md/role :readme)
+    (:md/bytes 539)
+    (:md/sha256 "30afe511a8cc8277807242fbda75044b2b9ba2f63f72b1cbdba0f3262d899ae3"))
+
+  (instance :gov/DocumentationArtifact :md/doc-95
+    (:md/path "packages/kami-engine-engine/docs/adr/0001-retire-empty-cljc-scaffold.md")
+    (:md/role :adr)
+    (:md/bytes 974)
+    (:md/sha256 "36ccafd7968def95d7cfe86f558bd30189825d7f5b3668fc734cee2e21eeeafb"))
+
+  (instance :gov/DocumentationArtifact :md/doc-96
+    (:md/path "packages/kami-engine-guest/CHANGELOG.md")
+    (:md/role :doc)
+    (:md/bytes 1057)
+    (:md/sha256 "9eafff03a29c1f9830d36403080ea5683ecee26318cc8487bfdeb8b6352a52ef"))
+
+  (instance :gov/DocumentationArtifact :md/doc-97
+    (:md/path "packages/kami-engine-guest/PROVENANCE.md")
+    (:md/role :doc)
+    (:md/bytes 857)
+    (:md/sha256 "36f95b5d103e10b0329ab2bff6e461468f0a8412043618d2e75a21f685fb9c91"))
+
+  (instance :gov/DocumentationArtifact :md/doc-98
+    (:md/path "packages/kami-engine-guest/README.md")
+    (:md/role :readme)
+    (:md/bytes 9133)
+    (:md/sha256 "2234ba9539cdb63ac6c85804f18d17c590e46671f1e142e69d2e844786a9699d"))
+
+  (instance :gov/DocumentationArtifact :md/doc-99
+    (:md/path "packages/kami-engine-hud-gpu/README.md")
+    (:md/role :readme)
+    (:md/bytes 2339)
+    (:md/sha256 "83ef9d670cf9ab549e60d89d845b769266f919f3d7f232e95942ea520abb29ed"))
+
+  (instance :gov/DocumentationArtifact :md/doc-100
+    (:md/path "packages/kami-engine-input-map/README.md")
+    (:md/role :readme)
+    (:md/bytes 4240)
+    (:md/sha256 "31e6a8ca99566f9a6f626314f99c81809f3070360641a228fd2e40328409a0f3"))
+
+  (instance :gov/DocumentationArtifact :md/doc-101
+    (:md/path "packages/kami-engine-io/README.md")
+    (:md/role :readme)
+    (:md/bytes 788)
+    (:md/sha256 "8b4044636a6d6e85b1da7cca5cc16db7f2fca6cc333a08ed4a91fe3b33052d00"))
+
+  (instance :gov/DocumentationArtifact :md/doc-102
+    (:md/path "packages/kami-engine-io/docs/adr/0001-retire-empty-cljc-scaffold.md")
+    (:md/role :adr)
+    (:md/bytes 992)
+    (:md/sha256 "94ff79224e0bab1ddf543095e4a80801949187b220332a317bb82b45cd5ee3ec"))
+
+  (instance :gov/DocumentationArtifact :md/doc-103
+    (:md/path "packages/kami-engine-render/README.md")
+    (:md/role :readme)
+    (:md/bytes 905)
+    (:md/sha256 "80a78462c3b9f69ebf03dc46ae2c6d1edbc3113ceb4d7d3f41d1f7d6eb857d8d"))
+
+  (instance :gov/DocumentationArtifact :md/doc-104
+    (:md/path "packages/kami-engine-render/docs/adr/0001-retire-empty-cljc-scaffold.md")
+    (:md/role :adr)
+    (:md/bytes 995)
+    (:md/sha256 "c7af4a34543596f1ff1bc594d908f63094d0ad890cf09872a86f431ffbf13453"))
+
+  (instance :gov/DocumentationArtifact :md/doc-105
+    (:md/path "packages/kami-engine-script-runtime/README.md")
+    (:md/role :readme)
+    (:md/bytes 913)
+    (:md/sha256 "930a6612359b785151e02d28613576b1500af94ba443c2ec23c0782464f0ec56"))
+
+  (instance :gov/DocumentationArtifact :md/doc-106
+    (:md/path "packages/kami-engine-script-runtime/docs/adr/0001-retire-empty-cljc-scaffold.md")
+    (:md/role :adr)
+    (:md/bytes 1003)
+    (:md/sha256 "45a0505431e4374fdbf489838a386fd66cd63af297af3a4c522079a369d90d5f"))
+
+  (instance :gov/DocumentationArtifact :md/doc-107
+    (:md/path "packages/kami-engine-sdk/ARCHITECTURE.md")
+    (:md/role :spec)
+    (:md/bytes 26712)
+    (:md/sha256 "0afb22429687832fdc54ecb45c84099a75cb07dbf643cacca129afc95c19aa3a"))
+
+  (instance :gov/DocumentationArtifact :md/doc-108
+    (:md/path "packages/kami-engine-sdk/README.md")
+    (:md/role :readme)
+    (:md/bytes 7598)
+    (:md/sha256 "37a05b55e777be2e5749a9c6c42fdf6275ab022b4f735ec3be0094d84a797f42"))
+
+  (instance :gov/DocumentationArtifact :md/doc-109
+    (:md/path "packages/kami-engine-web/README.md")
+    (:md/role :readme)
+    (:md/bytes 773)
+    (:md/sha256 "cc977a56d27612d62166214b4828e8eba9e42149983285b47ff0b6ef46227172"))
+
+  (instance :gov/DocumentationArtifact :md/doc-110
+    (:md/path "packages/kami-engine-web/docs/adr/0001-retire-empty-cljc-scaffold.md")
+    (:md/role :adr)
+    (:md/bytes 931)
+    (:md/sha256 "c7cc09ccebe590c8e12754cdbff65ee436b68bfcba682b93f47fc439ade611c4"))
+
+  (instance :gov/DocumentationArtifact :md/doc-111
+    (:md/path "packages/kami-game-scene/README.md")
+    (:md/role :readme)
+    (:md/bytes 7012)
+    (:md/sha256 "c3e03e2f20430b9369a7c8514b9c4cc95a3a50b00e2999d09fb3d252ac3ec030"))
+
+  (instance :gov/DocumentationArtifact :md/doc-112
+    (:md/path "packages/kami-genre-base-systems/README.md")
+    (:md/role :readme)
+    (:md/bytes 6837)
+    (:md/sha256 "e39d0862ad9867957ea2acd4e1d99e4b14ced90952b02c121766ded76afedbb7"))
+
+  (instance :gov/DocumentationArtifact :md/doc-113
+    (:md/path "packages/kami-genre-base-systems/scripts/verify/README.md")
+    (:md/role :readme)
+    (:md/bytes 1855)
+    (:md/sha256 "26bcc7ac67545f1e4e12403719371de560e2ff45b316fcdc002a9db98ae5283e"))
+
+  (instance :gov/DocumentationArtifact :md/doc-114
+    (:md/path "packages/kami-input-scene/README.md")
+    (:md/role :readme)
+    (:md/bytes 2330)
+    (:md/sha256 "6e12e7750b3b02fef560a23a4e17927b69ff84441fad508d70f04bb00232bfef"))
+
+  (instance :gov/DocumentationArtifact :md/doc-115
+    (:md/path "packages/kami-isekai-assets/CHANGELOG.md")
+    (:md/role :doc)
+    (:md/bytes 22222)
+    (:md/sha256 "057c15a692713148abb860e43cb54a133906c7685280f971ea513e68db5f6a4d"))
+
+  (instance :gov/DocumentationArtifact :md/doc-116
+    (:md/path "packages/kami-isekai-assets/README.md")
+    (:md/role :readme)
+    (:md/bytes 11657)
+    (:md/sha256 "84633c5ecc0dc76ae6583b3a6bb1f9f5cf930f2781472484de0f1d0e3e489741"))
+
+  (instance :gov/DocumentationArtifact :md/doc-117
+    (:md/path "packages/kami-postfx-scene/README.md")
+    (:md/role :readme)
+    (:md/bytes 3206)
+    (:md/sha256 "62dc2382781056e367c8292da09f9746179a4ff3b29120cb89092905e897c305"))
+
+  (instance :gov/DocumentationArtifact :md/doc-118
+    (:md/path "packages/kami-scene-contracts/README.md")
+    (:md/role :readme)
+    (:md/bytes 717)
+    (:md/sha256 "da95cc3487f22489d377abf27901849ff1fd7d23bf2246ec8f88c49f5cb095ea"))
+
+  (instance :gov/DocumentationArtifact :md/doc-119
+    (:md/path "packages/kami-skeleton-scene/README.md")
+    (:md/role :readme)
+    (:md/bytes 5180)
+    (:md/sha256 "5215d93f74f3abc8d6ebfefeecd1377ab1f360c4b51bbea8234475f81770c357"))
+
+  (instance :gov/DocumentationArtifact :md/doc-120
+    (:md/path "packages/kami-solar-helix-scene/README.md")
+    (:md/role :readme)
+    (:md/bytes 4250)
+    (:md/sha256 "35dba944fdd716f1f33736ebb2f8669f0c0c9a663a642cd1cb694390ba86f8a0"))
+
+  (instance :gov/DocumentationArtifact :md/doc-121
+    (:md/path "packages/kami-studio/README.md")
+    (:md/role :readme)
+    (:md/bytes 4015)
+    (:md/sha256 "74696af4bad2175a5fec7a5e178e68e1e8a9e493bb83862a8c42975c27310ce6"))
+
+  (instance :gov/DocumentationArtifact :md/doc-122
+    (:md/path "packages/kami-terrain-scene/README.md")
+    (:md/role :readme)
+    (:md/bytes 8864)
+    (:md/sha256 "edb6092cc8b9b12b49beebae19a492628d07f0a3e19d24a491856887f70d2ed8"))
+
+  (instance :gov/DocumentationArtifact :md/doc-123
+    (:md/path "packages/kami-vegetation-scene/README.md")
+    (:md/role :readme)
+    (:md/bytes 4130)
+    (:md/sha256 "255b109180ebca873ccb65c2e4803183dbe921f9c7a4234b48741ef135f23344"))
+
+  (instance :gov/DocumentationArtifact :md/doc-124
+    (:md/path "packages/kami-vehicle-scene/README.md")
+    (:md/role :readme)
+    (:md/bytes 6293)
+    (:md/sha256 "379ae4fbcda4f49a967250782c53997dd79efceb5b6aabb599e96742ce66a8b3"))
+
+  (instance :gov/DocumentationArtifact :md/doc-125
+    (:md/path "packages/kami-webvr/90-docs/adr/0001-kami-webvr-cljs-port.md")
+    (:md/role :adr)
+    (:md/bytes 2547)
+    (:md/sha256 "9f770cddb96ff99d9526417c69b8fd315cdbd925e712ab7a26d7502557c73284"))
+
+  (instance :gov/DocumentationArtifact :md/doc-126
+    (:md/path "packages/kami-webvr/README.md")
+    (:md/role :readme)
+    (:md/bytes 2921)
+    (:md/sha256 "4725b8ddd5c619094282fbea3ee6a2779190ccd7fea17aad4b69d02418162dd2"))
+
+)
