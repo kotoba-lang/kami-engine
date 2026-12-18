@@ -1,0 +1,2680 @@
+{
+  "actionTypes": {
+    "deprecate-architecture-decision": {
+      "apiName": "deprecate-architecture-decision",
+      "description": "Mark an ADR as deprecated or superseded when a newer decision replaces it, recording the replacement relationship.",
+      "displayName": "Deprecate Architecture Decision",
+      "operations": [
+        {
+          "objectTypeApiName": "KamiArchitectureDecision",
+          "type": "createObject"
+        }
+      ],
+      "parameters": {
+        "adrId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "AdrId",
+          "required": true,
+          "typeClasses": []
+        },
+        "adrTitle": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "AdrTitle",
+          "required": true,
+          "typeClasses": []
+        },
+        "affectedModules": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "AffectedModules",
+          "required": true,
+          "typeClasses": []
+        },
+        "canonicalTargetId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "CanonicalTargetId",
+          "required": false,
+          "typeClasses": []
+        },
+        "createdAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "CreatedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "decidedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "DecidedAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "decisionStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "DecisionStatus",
+          "required": true,
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "EgressPermitted",
+          "required": true,
+          "typeClasses": []
+        },
+        "executionMode": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ExecutionMode",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "governanceStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "GovernanceStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "admitted",
+                    "value": "admitted"
+                  },
+                  {
+                    "displayName": "passed",
+                    "value": "passed"
+                  },
+                  {
+                    "displayName": "recorded",
+                    "value": "recorded"
+                  },
+                  {
+                    "displayName": "blocked",
+                    "value": "blocked"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "isSuperseded": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "IsSuperseded",
+          "required": false,
+          "typeClasses": []
+        },
+        "ontologyVerificationState": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "OntologyVerificationState",
+          "required": false,
+          "typeClasses": []
+        },
+        "repositoryAnchorId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "RepositoryAnchorId",
+          "required": false,
+          "typeClasses": []
+        },
+        "updatedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "UpdatedAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "validationDigest": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ValidationDigest",
+          "required": true,
+          "typeClasses": []
+        }
+      },
+      "rid": "ri.action.deprecate-architecture-decision",
+      "status": "ACTIVE"
+    },
+    "mark-fixture-parity-tested": {
+      "apiName": "mark-fixture-parity-tested",
+      "description": "Flag a scene fixture as parity-tested after it passes cross-platform validation across WebGPU, CLJ-JVM, and WASM targets.",
+      "displayName": "Mark Fixture Parity Tested",
+      "operations": [
+        {
+          "objectTypeApiName": "KamiSceneFixture",
+          "type": "createObject"
+        }
+      ],
+      "parameters": {
+        "adapterId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "AdapterId",
+          "required": false,
+          "typeClasses": []
+        },
+        "canonicalTargetId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "CanonicalTargetId",
+          "required": false,
+          "typeClasses": []
+        },
+        "createdAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "CreatedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "EgressPermitted",
+          "required": true,
+          "typeClasses": []
+        },
+        "executionMode": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ExecutionMode",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "fixtureId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "FixtureId",
+          "required": true,
+          "typeClasses": []
+        },
+        "fixturePath": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "FixturePath",
+          "required": true,
+          "typeClasses": []
+        },
+        "format": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "Format",
+          "required": true,
+          "typeClasses": []
+        },
+        "governanceStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "GovernanceStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "admitted",
+                    "value": "admitted"
+                  },
+                  {
+                    "displayName": "passed",
+                    "value": "passed"
+                  },
+                  {
+                    "displayName": "recorded",
+                    "value": "recorded"
+                  },
+                  {
+                    "displayName": "blocked",
+                    "value": "blocked"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "isParityTested": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "IsParityTested",
+          "required": true,
+          "typeClasses": []
+        },
+        "lastModified": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "LastModified",
+          "required": false,
+          "typeClasses": []
+        },
+        "ledgerEntryId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "LedgerEntryId",
+          "required": false,
+          "typeClasses": []
+        },
+        "ontologyVerificationState": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "OntologyVerificationState",
+          "required": false,
+          "typeClasses": []
+        },
+        "repositoryAnchorId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "RepositoryAnchorId",
+          "required": false,
+          "typeClasses": []
+        },
+        "updatedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "UpdatedAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "validationDigest": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ValidationDigest",
+          "required": true,
+          "typeClasses": []
+        }
+      },
+      "rid": "ri.action.mark-fixture-parity-tested",
+      "status": "ACTIVE"
+    },
+    "promote-migration-phase": {
+      "apiName": "promote-migration-phase",
+      "description": "Advance a migration ledger entry to the next phase (planned → in-progress → verified → complete) after evidence verification.",
+      "displayName": "Promote Migration Phase",
+      "operations": [
+        {
+          "objectTypeApiName": "KamiMigrationLedgerEntry",
+          "type": "createObject"
+        }
+      ],
+      "parameters": {
+        "canonicalTargetId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "CanonicalTargetId",
+          "required": false,
+          "typeClasses": []
+        },
+        "completedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "CompletedAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "createdAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "CreatedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "EgressPermitted",
+          "required": true,
+          "typeClasses": []
+        },
+        "executionMode": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ExecutionMode",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "governanceStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "GovernanceStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "admitted",
+                    "value": "admitted"
+                  },
+                  {
+                    "displayName": "passed",
+                    "value": "passed"
+                  },
+                  {
+                    "displayName": "recorded",
+                    "value": "recorded"
+                  },
+                  {
+                    "displayName": "blocked",
+                    "value": "blocked"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "isVerified": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "IsVerified",
+          "required": false,
+          "typeClasses": []
+        },
+        "ledgerEntryId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "LedgerEntryId",
+          "required": true,
+          "typeClasses": []
+        },
+        "migrationPhase": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "MigrationPhase",
+          "required": true,
+          "typeClasses": []
+        },
+        "ontologyVerificationState": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "OntologyVerificationState",
+          "required": false,
+          "typeClasses": []
+        },
+        "repositoryAnchorId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "RepositoryAnchorId",
+          "required": false,
+          "typeClasses": []
+        },
+        "sourceModule": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "SourceModule",
+          "required": true,
+          "typeClasses": []
+        },
+        "targetModule": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "TargetModule",
+          "required": true,
+          "typeClasses": []
+        },
+        "updatedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "UpdatedAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "validationDigest": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ValidationDigest",
+          "required": true,
+          "typeClasses": []
+        }
+      },
+      "rid": "ri.action.promote-migration-phase",
+      "status": "ACTIVE"
+    },
+    "register-adapter-target": {
+      "apiName": "register-adapter-target",
+      "description": "Register a new native or backend adapter target in the adapter registry, specifying backend type and external repository reference.",
+      "displayName": "Register Adapter Target",
+      "operations": [
+        {
+          "objectTypeApiName": "AdapterTarget",
+          "type": "createObject"
+        }
+      ],
+      "parameters": {
+        "adapterId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "AdapterId",
+          "required": true,
+          "typeClasses": []
+        },
+        "adapterName": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "AdapterName",
+          "required": true,
+          "typeClasses": []
+        },
+        "backendType": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "BackendType",
+          "required": true,
+          "typeClasses": []
+        },
+        "canonicalTargetId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "CanonicalTargetId",
+          "required": false,
+          "typeClasses": []
+        },
+        "contractId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ContractId",
+          "required": false,
+          "typeClasses": []
+        },
+        "createdAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "CreatedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "EgressPermitted",
+          "required": true,
+          "typeClasses": []
+        },
+        "executionMode": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ExecutionMode",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "governanceStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "GovernanceStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "admitted",
+                    "value": "admitted"
+                  },
+                  {
+                    "displayName": "passed",
+                    "value": "passed"
+                  },
+                  {
+                    "displayName": "recorded",
+                    "value": "recorded"
+                  },
+                  {
+                    "displayName": "blocked",
+                    "value": "blocked"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "isActive": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "IsActive",
+          "required": false,
+          "typeClasses": []
+        },
+        "ontologyVerificationState": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "OntologyVerificationState",
+          "required": false,
+          "typeClasses": []
+        },
+        "registeredAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "RegisteredAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "repositoryAnchorId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "RepositoryAnchorId",
+          "required": false,
+          "typeClasses": []
+        },
+        "repositoryRef": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "RepositoryRef",
+          "required": true,
+          "typeClasses": []
+        },
+        "updatedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "UpdatedAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "validationDigest": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ValidationDigest",
+          "required": true,
+          "typeClasses": []
+        }
+      },
+      "rid": "ri.action.register-adapter-target",
+      "status": "ACTIVE"
+    },
+    "verify-contract-consistency": {
+      "apiName": "verify-contract-consistency",
+      "description": "Run scripts/wit_test.cljk to check that the EDN IDL, generated WIT, and kami-clj builtin host import map agree, updating the isConsistent flag.",
+      "displayName": "Verify Contract Consistency",
+      "operations": [
+        {
+          "objectTypeApiName": "KamiContractArtifact",
+          "type": "createObject"
+        }
+      ],
+      "parameters": {
+        "adrId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "AdrId",
+          "required": false,
+          "typeClasses": []
+        },
+        "canonicalTargetId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "CanonicalTargetId",
+          "required": false,
+          "typeClasses": []
+        },
+        "contractId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ContractId",
+          "required": true,
+          "typeClasses": []
+        },
+        "contractPath": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ContractPath",
+          "required": true,
+          "typeClasses": []
+        },
+        "contractType": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ContractType",
+          "required": true,
+          "typeClasses": []
+        },
+        "createdAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "CreatedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "EgressPermitted",
+          "required": true,
+          "typeClasses": []
+        },
+        "executionMode": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ExecutionMode",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "governanceStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "GovernanceStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "admitted",
+                    "value": "admitted"
+                  },
+                  {
+                    "displayName": "passed",
+                    "value": "passed"
+                  },
+                  {
+                    "displayName": "recorded",
+                    "value": "recorded"
+                  },
+                  {
+                    "displayName": "blocked",
+                    "value": "blocked"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "isConsistent": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "IsConsistent",
+          "required": true,
+          "typeClasses": []
+        },
+        "lastVerified": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "LastVerified",
+          "required": false,
+          "typeClasses": []
+        },
+        "ontologyVerificationState": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "OntologyVerificationState",
+          "required": false,
+          "typeClasses": []
+        },
+        "repositoryAnchorId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "RepositoryAnchorId",
+          "required": false,
+          "typeClasses": []
+        },
+        "scriptId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ScriptId",
+          "required": false,
+          "typeClasses": []
+        },
+        "updatedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "UpdatedAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "validationDigest": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ValidationDigest",
+          "required": true,
+          "typeClasses": []
+        }
+      },
+      "rid": "ri.action.verify-contract-consistency",
+      "status": "ACTIVE"
+    }
+  },
+  "actionTypesFullMetadata": {},
+  "interfaceTypes": {
+    "gov.DomainGovernedArtifact": {
+      "allExtendsInterfaces": [],
+      "allLinks": {},
+      "allProperties": {
+        "gov.egressPermitted": {
+          "apiName": "gov.egressPermitted",
+          "dataType": {
+            "type": "boolean"
+          },
+          "displayName": "gov.egressPermitted",
+          "required": false,
+          "rid": "ri.interface.gov.DomainGovernedArtifact.gov.egressPermitted",
+          "typeClasses": []
+        },
+        "gov.executionMode": {
+          "apiName": "gov.executionMode",
+          "dataType": {
+            "type": "string"
+          },
+          "displayName": "gov.executionMode",
+          "required": false,
+          "rid": "ri.interface.gov.DomainGovernedArtifact.gov.executionMode",
+          "typeClasses": []
+        },
+        "gov.governanceStatus": {
+          "apiName": "gov.governanceStatus",
+          "dataType": {
+            "type": "string"
+          },
+          "displayName": "gov.governanceStatus",
+          "required": false,
+          "rid": "ri.interface.gov.DomainGovernedArtifact.gov.governanceStatus",
+          "typeClasses": []
+        },
+        "gov.validationDigest": {
+          "apiName": "gov.validationDigest",
+          "dataType": {
+            "type": "string"
+          },
+          "displayName": "gov.validationDigest",
+          "required": false,
+          "rid": "ri.interface.gov.DomainGovernedArtifact.gov.validationDigest",
+          "typeClasses": []
+        }
+      },
+      "allPropertiesV2": {},
+      "apiName": "gov.DomainGovernedArtifact",
+      "description": "Canonical governed artifact interface imported from west-manifest governance-core.",
+      "displayName": "DomainGovernedArtifact",
+      "extendsInterfaces": [],
+      "implementedByObjectTypes": [],
+      "links": {},
+      "properties": {
+        "gov.egressPermitted": {
+          "apiName": "gov.egressPermitted",
+          "dataType": {
+            "type": "boolean"
+          },
+          "displayName": "gov.egressPermitted",
+          "required": false,
+          "rid": "ri.interface.gov.DomainGovernedArtifact.gov.egressPermitted",
+          "typeClasses": []
+        },
+        "gov.executionMode": {
+          "apiName": "gov.executionMode",
+          "dataType": {
+            "type": "string"
+          },
+          "displayName": "gov.executionMode",
+          "required": false,
+          "rid": "ri.interface.gov.DomainGovernedArtifact.gov.executionMode",
+          "typeClasses": []
+        },
+        "gov.governanceStatus": {
+          "apiName": "gov.governanceStatus",
+          "dataType": {
+            "type": "string"
+          },
+          "displayName": "gov.governanceStatus",
+          "required": false,
+          "rid": "ri.interface.gov.DomainGovernedArtifact.gov.governanceStatus",
+          "typeClasses": []
+        },
+        "gov.validationDigest": {
+          "apiName": "gov.validationDigest",
+          "dataType": {
+            "type": "string"
+          },
+          "displayName": "gov.validationDigest",
+          "required": false,
+          "rid": "ri.interface.gov.DomainGovernedArtifact.gov.validationDigest",
+          "typeClasses": []
+        }
+      },
+      "propertiesV2": {},
+      "rid": "ri.interface.gov.DomainGovernedArtifact"
+    }
+  },
+  "objectTypes": {
+    "AdapterTarget": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "gov.DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "consumedFixtures",
+          "cardinality": "MANY",
+          "displayName": "consumedFixtures",
+          "linkTypeRid": "ri.AdapterTarget.adapter-consumes-fixture.KamiSceneFixture",
+          "objectTypeApiName": "KamiSceneFixture",
+          "status": "ACTIVE"
+        },
+        {
+          "apiName": "governedAdapters",
+          "cardinality": "ONE",
+          "displayName": "governedAdapters",
+          "foreignKeyPropertyApiName": "contractId",
+          "linkTypeRid": "ri.KamiContractArtifact.contract-governs-adapter.AdapterTarget",
+          "objectTypeApiName": "KamiContractArtifact",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "AdapterTarget",
+        "datasources": [],
+        "description": "A native or backend runtime target registered in docs/adapter-registry.edn, owned by an external adapter repository.",
+        "displayName": "Adapter Target",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "adapterId",
+        "properties": {
+          "adapterId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "AdapterId",
+            "rid": "ri.AdapterTarget.adapterId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "adapterName": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "AdapterName",
+            "rid": "ri.AdapterTarget.adapterName",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "backendType": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "BackendType",
+            "rid": "ri.AdapterTarget.backendType",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "canonicalTargetId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "CanonicalTargetId",
+            "rid": "ri.AdapterTarget.canonicalTargetId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "contractId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ContractId",
+            "rid": "ri.AdapterTarget.contractId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.AdapterTarget.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.AdapterTarget.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.AdapterTarget.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.AdapterTarget.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "isActive": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "IsActive",
+            "rid": "ri.AdapterTarget.isActive",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "ontologyVerificationState": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "OntologyVerificationState",
+            "rid": "ri.AdapterTarget.ontologyVerificationState",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "registeredAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "RegisteredAt",
+            "rid": "ri.AdapterTarget.registeredAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "repositoryAnchorId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "RepositoryAnchorId",
+            "rid": "ri.AdapterTarget.repositoryAnchorId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "repositoryRef": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "RepositoryRef",
+            "rid": "ri.AdapterTarget.repositoryRef",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.AdapterTarget.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.AdapterTarget.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.AdapterTarget",
+        "status": "ACTIVE",
+        "titleProperty": "adapterId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
+    "KamiArchitectureDecision": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "gov.DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "governingDecisions",
+          "cardinality": "MANY",
+          "displayName": "governingDecisions",
+          "linkTypeRid": "ri.KamiArchitectureDecision.adr-governs-module.KamiContractArtifact",
+          "objectTypeApiName": "KamiContractArtifact",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "KamiArchitectureDecision",
+        "datasources": [],
+        "description": "An ADR (Architecture Decision Record) in 90-docs/adr/ governing engine design, compatibility, or migration policy.",
+        "displayName": "Architecture Decision",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "adrId",
+        "properties": {
+          "adrId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "AdrId",
+            "rid": "ri.KamiArchitectureDecision.adrId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "adrTitle": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "AdrTitle",
+            "rid": "ri.KamiArchitectureDecision.adrTitle",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "affectedModules": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "AffectedModules",
+            "rid": "ri.KamiArchitectureDecision.affectedModules",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "canonicalTargetId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "CanonicalTargetId",
+            "rid": "ri.KamiArchitectureDecision.canonicalTargetId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.KamiArchitectureDecision.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "decidedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "DecidedAt",
+            "rid": "ri.KamiArchitectureDecision.decidedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "decisionStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "DecisionStatus",
+            "rid": "ri.KamiArchitectureDecision.decisionStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.KamiArchitectureDecision.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.KamiArchitectureDecision.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.KamiArchitectureDecision.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "isSuperseded": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "IsSuperseded",
+            "rid": "ri.KamiArchitectureDecision.isSuperseded",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "ontologyVerificationState": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "OntologyVerificationState",
+            "rid": "ri.KamiArchitectureDecision.ontologyVerificationState",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "repositoryAnchorId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "RepositoryAnchorId",
+            "rid": "ri.KamiArchitectureDecision.repositoryAnchorId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.KamiArchitectureDecision.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.KamiArchitectureDecision.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.KamiArchitectureDecision",
+        "status": "ACTIVE",
+        "titleProperty": "adrId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
+    "KamiContractArtifact": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "gov.DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "governingContracts",
+          "cardinality": "MANY",
+          "displayName": "governingContracts",
+          "linkTypeRid": "ri.KamiContractArtifact.contract-governs-adapter.AdapterTarget",
+          "objectTypeApiName": "AdapterTarget",
+          "status": "ACTIVE"
+        },
+        {
+          "apiName": "governedArtifacts",
+          "cardinality": "ONE",
+          "displayName": "governedArtifacts",
+          "foreignKeyPropertyApiName": "adrId",
+          "linkTypeRid": "ri.KamiArchitectureDecision.adr-governs-module.KamiContractArtifact",
+          "objectTypeApiName": "KamiArchitectureDecision",
+          "status": "ACTIVE"
+        },
+        {
+          "apiName": "referencingScripts",
+          "cardinality": "ONE",
+          "displayName": "referencingScripts",
+          "foreignKeyPropertyApiName": "scriptId",
+          "linkTypeRid": "ri.KamiGameScript.game-script-uses-contract.KamiContractArtifact",
+          "objectTypeApiName": "KamiGameScript",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "KamiContractArtifact",
+        "datasources": [],
+        "description": "A WIT interface contract, EDN IDL, or CLJC host-import-map artifact that defines the host interface surface between Kami modules.",
+        "displayName": "Contract Artifact",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "contractId",
+        "properties": {
+          "adrId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "AdrId",
+            "rid": "ri.KamiContractArtifact.adrId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "canonicalTargetId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "CanonicalTargetId",
+            "rid": "ri.KamiContractArtifact.canonicalTargetId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "contractId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ContractId",
+            "rid": "ri.KamiContractArtifact.contractId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "contractPath": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ContractPath",
+            "rid": "ri.KamiContractArtifact.contractPath",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "contractType": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ContractType",
+            "rid": "ri.KamiContractArtifact.contractType",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.KamiContractArtifact.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.KamiContractArtifact.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.KamiContractArtifact.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.KamiContractArtifact.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "isConsistent": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "IsConsistent",
+            "rid": "ri.KamiContractArtifact.isConsistent",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "lastVerified": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "LastVerified",
+            "rid": "ri.KamiContractArtifact.lastVerified",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "ontologyVerificationState": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "OntologyVerificationState",
+            "rid": "ri.KamiContractArtifact.ontologyVerificationState",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "repositoryAnchorId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "RepositoryAnchorId",
+            "rid": "ri.KamiContractArtifact.repositoryAnchorId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "scriptId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ScriptId",
+            "rid": "ri.KamiContractArtifact.scriptId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.KamiContractArtifact.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.KamiContractArtifact.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.KamiContractArtifact",
+        "status": "ACTIVE",
+        "titleProperty": "contractId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
+    "KamiGameScript": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "gov.DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "usedContracts",
+          "cardinality": "MANY",
+          "displayName": "usedContracts",
+          "linkTypeRid": "ri.KamiGameScript.game-script-uses-contract.KamiContractArtifact",
+          "objectTypeApiName": "KamiContractArtifact",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "KamiGameScript",
+        "datasources": [],
+        "description": "A CLJK Clojure-WASM game-scripting artifact used by kami-clj-play or hermes automation profiles.",
+        "displayName": "Game Script",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "scriptId",
+        "properties": {
+          "canonicalTargetId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "CanonicalTargetId",
+            "rid": "ri.KamiGameScript.canonicalTargetId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.KamiGameScript.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.KamiGameScript.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.KamiGameScript.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "gameName": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GameName",
+            "rid": "ri.KamiGameScript.gameName",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.KamiGameScript.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "isPlayable": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "IsPlayable",
+            "rid": "ri.KamiGameScript.isPlayable",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "ontologyVerificationState": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "OntologyVerificationState",
+            "rid": "ri.KamiGameScript.ontologyVerificationState",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "repositoryAnchorId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "RepositoryAnchorId",
+            "rid": "ri.KamiGameScript.repositoryAnchorId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "runtimeTarget": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "RuntimeTarget",
+            "rid": "ri.KamiGameScript.runtimeTarget",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "scriptId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ScriptId",
+            "rid": "ri.KamiGameScript.scriptId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "scriptPath": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ScriptPath",
+            "rid": "ri.KamiGameScript.scriptPath",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.KamiGameScript.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.KamiGameScript.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.KamiGameScript",
+        "status": "ACTIVE",
+        "titleProperty": "scriptId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
+    "KamiMigrationLedgerEntry": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "gov.DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "trackedFixtures",
+          "cardinality": "MANY",
+          "displayName": "trackedFixtures",
+          "linkTypeRid": "ri.KamiMigrationLedgerEntry.migration-entry-tracks-fixture.KamiSceneFixture",
+          "objectTypeApiName": "KamiSceneFixture",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "KamiMigrationLedgerEntry",
+        "datasources": [],
+        "description": "A single entry in docs/migration-ledger.json tracking a port-rewrite or cross-platform migration step.",
+        "displayName": "Migration Ledger Entry",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "ledgerEntryId",
+        "properties": {
+          "canonicalTargetId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "CanonicalTargetId",
+            "rid": "ri.KamiMigrationLedgerEntry.canonicalTargetId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "completedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CompletedAt",
+            "rid": "ri.KamiMigrationLedgerEntry.completedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.KamiMigrationLedgerEntry.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.KamiMigrationLedgerEntry.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.KamiMigrationLedgerEntry.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.KamiMigrationLedgerEntry.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "isVerified": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "IsVerified",
+            "rid": "ri.KamiMigrationLedgerEntry.isVerified",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "ledgerEntryId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "LedgerEntryId",
+            "rid": "ri.KamiMigrationLedgerEntry.ledgerEntryId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "migrationPhase": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "MigrationPhase",
+            "rid": "ri.KamiMigrationLedgerEntry.migrationPhase",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "ontologyVerificationState": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "OntologyVerificationState",
+            "rid": "ri.KamiMigrationLedgerEntry.ontologyVerificationState",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "repositoryAnchorId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "RepositoryAnchorId",
+            "rid": "ri.KamiMigrationLedgerEntry.repositoryAnchorId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "sourceModule": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "SourceModule",
+            "rid": "ri.KamiMigrationLedgerEntry.sourceModule",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "targetModule": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "TargetModule",
+            "rid": "ri.KamiMigrationLedgerEntry.targetModule",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.KamiMigrationLedgerEntry.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.KamiMigrationLedgerEntry.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.KamiMigrationLedgerEntry",
+        "status": "ACTIVE",
+        "titleProperty": "ledgerEntryId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
+    "KamiSceneFixture": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "gov.DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "consumingAdapters",
+          "cardinality": "ONE",
+          "displayName": "consumingAdapters",
+          "foreignKeyPropertyApiName": "adapterId",
+          "linkTypeRid": "ri.AdapterTarget.adapter-consumes-fixture.KamiSceneFixture",
+          "objectTypeApiName": "AdapterTarget",
+          "status": "ACTIVE"
+        },
+        {
+          "apiName": "trackingEntries",
+          "cardinality": "ONE",
+          "displayName": "trackingEntries",
+          "foreignKeyPropertyApiName": "ledgerEntryId",
+          "linkTypeRid": "ri.KamiMigrationLedgerEntry.migration-entry-tracks-fixture.KamiSceneFixture",
+          "objectTypeApiName": "KamiMigrationLedgerEntry",
+          "status": "ACTIVE"
+        },
+        {
+          "apiName": "repositoryAnchor",
+          "cardinality": "ONE",
+          "displayName": "repositoryAnchor",
+          "foreignKeyPropertyApiName": "repositoryAnchorId",
+          "linkTypeRid": "ri.gov.RepositoryAnchor.kami-engine-ontology-to-repository-anchor.KamiSceneFixture",
+          "objectTypeApiName": "gov.RepositoryAnchor",
+          "status": "ACTIVE"
+        },
+        {
+          "apiName": "canonicalDomain",
+          "cardinality": "ONE",
+          "displayName": "canonicalDomain",
+          "foreignKeyPropertyApiName": "canonicalTargetId",
+          "linkTypeRid": "ri.oac.SekaiShushuDomain.kami-engine-ontology-to-canonical-parent.KamiSceneFixture",
+          "objectTypeApiName": "oac.SekaiShushuDomain",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "KamiSceneFixture",
+        "datasources": [],
+        "description": "An EDN/YAML/URDF scene fixture used by Kami physics, rendering, or robotics subsystems for simulation and parity testing.",
+        "displayName": "Scene Fixture",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "fixtureId",
+        "properties": {
+          "adapterId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "AdapterId",
+            "rid": "ri.KamiSceneFixture.adapterId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "canonicalTargetId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "CanonicalTargetId",
+            "rid": "ri.KamiSceneFixture.canonicalTargetId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.KamiSceneFixture.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.KamiSceneFixture.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.KamiSceneFixture.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "fixtureId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "FixtureId",
+            "rid": "ri.KamiSceneFixture.fixtureId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "fixturePath": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "FixturePath",
+            "rid": "ri.KamiSceneFixture.fixturePath",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "format": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "Format",
+            "rid": "ri.KamiSceneFixture.format",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.KamiSceneFixture.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "isParityTested": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "IsParityTested",
+            "rid": "ri.KamiSceneFixture.isParityTested",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "lastModified": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "LastModified",
+            "rid": "ri.KamiSceneFixture.lastModified",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "ledgerEntryId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "LedgerEntryId",
+            "rid": "ri.KamiSceneFixture.ledgerEntryId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "ontologyVerificationState": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "OntologyVerificationState",
+            "rid": "ri.KamiSceneFixture.ontologyVerificationState",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "repositoryAnchorId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "RepositoryAnchorId",
+            "rid": "ri.KamiSceneFixture.repositoryAnchorId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.KamiSceneFixture.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.KamiSceneFixture.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.KamiSceneFixture",
+        "status": "ACTIVE",
+        "titleProperty": "fixtureId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
+    "gov.RepositoryAnchor": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {},
+      "linkTypes": [
+        {
+          "apiName": "kamiEngineOntologyGovernedRecords",
+          "cardinality": "MANY",
+          "displayName": "kamiEngineOntologyGovernedRecords",
+          "linkTypeRid": "ri.gov.RepositoryAnchor.kami-engine-ontology-to-repository-anchor.KamiSceneFixture",
+          "objectTypeApiName": "KamiSceneFixture",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "gov.RepositoryAnchor",
+        "datasources": [],
+        "displayName": "Repository Anchor",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "repoId",
+        "properties": {
+          "org": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "Owned Organization",
+            "rid": "ri.gov.RepositoryAnchor.org",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "repoId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "Repository ID",
+            "rid": "ri.gov.RepositoryAnchor.repoId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "verificationState": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "Verification State",
+            "rid": "ri.gov.RepositoryAnchor.verificationState",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.gov.RepositoryAnchor",
+        "status": "ACTIVE",
+        "titleProperty": "repoId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
+    "oac.SekaiShushuDomain": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {},
+      "linkTypes": [
+        {
+          "apiName": "kamiEngineOntologyDomainItems",
+          "cardinality": "MANY",
+          "displayName": "kamiEngineOntologyDomainItems",
+          "linkTypeRid": "ri.oac.SekaiShushuDomain.kami-engine-ontology-to-canonical-parent.KamiSceneFixture",
+          "objectTypeApiName": "KamiSceneFixture",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "oac.SekaiShushuDomain",
+        "datasources": [],
+        "displayName": "Sekai Shushu Domain",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "domainId",
+        "properties": {
+          "canonicalCode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "Canonical Code",
+            "rid": "ri.oac.SekaiShushuDomain.canonicalCode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "domainId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "Canonical Parent ID",
+            "rid": "ri.oac.SekaiShushuDomain.domainId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.oac.SekaiShushuDomain",
+        "status": "ACTIVE",
+        "titleProperty": "domainId"
+      },
+      "sharedPropertyTypeMapping": {}
+    }
+  },
+  "ontology": {
+    "apiName": "kotobaLangKamiEngine",
+    "description": "Models the Kotoba/CLJ/EDN/WIT asset and contract repository for the Kami engine family, covering scene fixtures, adapter targets, physics contracts, and CLJC game-scripting artifacts.",
+    "displayName": "Kami Engine Asset & Contract Ontology",
+    "rid": "ri.ontology.main.ontology.kotoba-lang-kami-engine-v1"
+  },
+  "queryTypes": {},
+  "sharedPropertyTypes": {
+    "gov.egressPermitted": {
+      "apiName": "gov.egressPermitted",
+      "dataType": {
+        "type": "boolean"
+      },
+      "displayName": "gov.egressPermitted",
+      "rid": "ri.spt.gov.egressPermitted",
+      "typeClasses": []
+    },
+    "gov.executionMode": {
+      "apiName": "gov.executionMode",
+      "dataType": {
+        "type": "string"
+      },
+      "displayName": "gov.executionMode",
+      "rid": "ri.spt.gov.executionMode",
+      "typeClasses": []
+    },
+    "gov.governanceStatus": {
+      "apiName": "gov.governanceStatus",
+      "dataType": {
+        "type": "string"
+      },
+      "displayName": "gov.governanceStatus",
+      "rid": "ri.spt.gov.governanceStatus",
+      "typeClasses": []
+    },
+    "gov.validationDigest": {
+      "apiName": "gov.validationDigest",
+      "dataType": {
+        "type": "string"
+      },
+      "displayName": "gov.validationDigest",
+      "rid": "ri.spt.gov.validationDigest",
+      "typeClasses": []
+    }
+  },
+  "valueTypes": {}
+}

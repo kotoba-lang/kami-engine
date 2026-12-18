@@ -22,13 +22,13 @@
   "native": "already native: .kotoba sources and the Amu gate runner and CI definition"
  },
  "counts": {
-  "tracked": 1425,
+  "tracked": 1461,
   "class": {
-   "a": 244,
-   "c": 44,
-   "d": 124,
-   "keep": 415,
-   "native": 87,
+   "a": 248,
+   "c": 65,
+   "d": 125,
+   "keep": 423,
+   "native": 89,
    "o": 511
   },
   "port": {
@@ -909,7 +909,7 @@
   "status": "proposed 2026-10-31; entries apply the rule and stand unless the owner overrides them; kami-creative-studio decided by the owner 2026-10-31",
   "counts": {
    "kami-engine": {
-    "kami-engine": 75,
+    "kami-engine": 76,
     "kotoba": 34
    },
    "kotoba": {
@@ -1415,6 +1415,19 @@
    "classes": {
     "c": 2,
     "d": 1
+   },
+   "depends-on": [],
+   "placement": "kami-engine"
+  },
+  {
+   "unit": "osdk",
+   "files": 36,
+   "classes": {
+    "a": 4,
+    "c": 21,
+    "d": 1,
+    "keep": 8,
+    "native": 2
    },
    "depends-on": [],
    "placement": "kami-engine"
@@ -6082,6 +6095,193 @@
    "unit": "(root)",
    "class": "d",
    "note": "kbb/nbb manifest; JUN-647 decides what the hand-run oracle keeps"
+  },
+  {
+   "path": "osdk/.gitignore",
+   "unit": "osdk",
+   "class": "keep"
+  },
+  {
+   "path": "osdk/README.md",
+   "unit": "osdk",
+   "class": "keep"
+  },
+  {
+   "path": "osdk/cli.mts",
+   "unit": "osdk",
+   "class": "keep",
+   "note": "unclassified extension"
+  },
+  {
+   "path": "osdk/constants.mts",
+   "unit": "osdk",
+   "class": "keep",
+   "note": "unclassified extension"
+  },
+  {
+   "path": "osdk/docs-manifest.oac.kotoba",
+   "unit": "osdk",
+   "class": "native"
+  },
+  {
+   "path": "osdk/generate-sdk.mts",
+   "unit": "osdk",
+   "class": "keep",
+   "note": "unclassified extension"
+  },
+  {
+   "path": "osdk/ontology-metadata.json",
+   "unit": "osdk",
+   "class": "a"
+  },
+  {
+   "path": "osdk/ontology.json",
+   "unit": "osdk",
+   "class": "a"
+  },
+  {
+   "path": "osdk/ontology.mts",
+   "unit": "osdk",
+   "class": "keep",
+   "note": "unclassified extension"
+  },
+  {
+   "path": "osdk/ontology.oac.kotoba",
+   "unit": "osdk",
+   "class": "native"
+  },
+  {
+   "path": "osdk/osdk.test.mts",
+   "unit": "osdk",
+   "class": "keep",
+   "note": "unclassified extension"
+  },
+  {
+   "path": "osdk/package.json",
+   "unit": "osdk",
+   "class": "d",
+   "note": "kbb/nbb manifest; JUN-647 decides what the hand-run oracle keeps"
+  },
+  {
+   "path": "osdk/runtime.mts",
+   "unit": "osdk",
+   "class": "keep",
+   "note": "unclassified extension"
+  },
+  {
+   "path": "osdk/sdk-manifest.json",
+   "unit": "osdk",
+   "class": "a"
+  },
+  {
+   "path": "osdk/sdk/OntologyMetadata.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/index.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/actions.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/actions/deprecateArchitectureDecision.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/actions/markFixtureParityTested.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/actions/promoteMigrationPhase.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/actions/registerAdapterTarget.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/actions/verifyContractConsistency.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/agents.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/interfaces.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/objects.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/objects/AdapterTarget.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/objects/KamiArchitectureDecision.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/objects/KamiContractArtifact.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/objects/KamiGameScript.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/objects/KamiMigrationLedgerEntry.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/objects/KamiSceneFixture.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/objects/RepositoryAnchor.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/objects/SekaiShushuDomain.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/queries.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/tsconfig.json",
+   "unit": "osdk",
+   "class": "a"
   },
   {
    "path": "package.json",

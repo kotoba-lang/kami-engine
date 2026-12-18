@@ -1,0 +1,94 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.kotoba-lang-kami-engine-v1",
+  "ontologyApiName": "kotobaLangKamiEngine",
+  "ontologySha256": "b0163f597a1953b8cbd0e7698280ee450e8fcd7086e26590ff58df52c2ce64a2",
+  "ontologyMetadataSha256": "d9435d9a2073eb047f212ed2e4ed5ecb3745a18705a4e2184d8acf668473b0f5",
+  "sdkTreeSha256": "ae832a32c496406da745d185f50ee1ab27be23b647f4764b06e4f637a9a80007",
+  "fileCount": 21,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "b0e87bd860f14e446e7b1febde1f6bb3580d05ffa193afe18830b9241636e689"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "f8fd16a70fdf3c14a1ba3289c3d4157c20a3e846a6e187abfaa9c696ea5e9f64"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "c6e12510f596007d7ad9f7a0d4917a633e232065005e0a034ca8af01613a68f9"
+    },
+    {
+      "path": "sdk/ontology/actions/deprecateArchitectureDecision.ts",
+      "sha256": "9fd7729eac18de0e40d0d345b13b8082ba4865d869c77afe6c34064cd80b8437"
+    },
+    {
+      "path": "sdk/ontology/actions/markFixtureParityTested.ts",
+      "sha256": "2fa09ef898a633b32a48fdc78c6bcd215a8be1c938a08abd51074383e0aa9716"
+    },
+    {
+      "path": "sdk/ontology/actions/promoteMigrationPhase.ts",
+      "sha256": "0d046c36077681b75c1c0664339d3e9f207691191b310979cd29edffb491883b"
+    },
+    {
+      "path": "sdk/ontology/actions/registerAdapterTarget.ts",
+      "sha256": "517b3dc4f5ccd7f7534affeeb6acf370d274d8b79fbbb0fe0248cfdf16cde5cd"
+    },
+    {
+      "path": "sdk/ontology/actions/verifyContractConsistency.ts",
+      "sha256": "2d503d407615a37b4159aafd36833d0becec0598190f19639f04b515632f22fe"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "ac53fde8353c9801d02af7d3d3bfeb11ad11ae20d715e847a3bde7fb8a24ea8b"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "c1a90757d51cf5a3fd1a7e4acf6ca356fdc82170b5b8a4aef925c77a13f76f0f"
+    },
+    {
+      "path": "sdk/ontology/objects/AdapterTarget.ts",
+      "sha256": "4c80b02d10d52d2355dff21eb30fe937eb7b75564e6c4dd6faddcf96cecdef3b"
+    },
+    {
+      "path": "sdk/ontology/objects/KamiArchitectureDecision.ts",
+      "sha256": "b0ea7ddeca849da836c0b7a111bac003428c07d69ea8dee8d0d089bb0f6e6372"
+    },
+    {
+      "path": "sdk/ontology/objects/KamiContractArtifact.ts",
+      "sha256": "32d9e943c5020322125b78cc5405dd0cbd085f2623e4adfe21a23fee300743ab"
+    },
+    {
+      "path": "sdk/ontology/objects/KamiGameScript.ts",
+      "sha256": "c4c12470748c60924e8238226040b622a17c9b79d2efa39ffcfed5a9277cd5a7"
+    },
+    {
+      "path": "sdk/ontology/objects/KamiMigrationLedgerEntry.ts",
+      "sha256": "21f58698c3fdeaf12f97cb04d84e07c58b2f3990d92381977fa80e9c8e5a0c9c"
+    },
+    {
+      "path": "sdk/ontology/objects/KamiSceneFixture.ts",
+      "sha256": "21cb6d21da637714f6b2c14b394d22dacfb2600adb79e2339539d270645a6c61"
+    },
+    {
+      "path": "sdk/ontology/objects/RepositoryAnchor.ts",
+      "sha256": "3b60254bf3aa774e4a8583345edece2a6f48f692a1b9ccf52837d9179c61a53d"
+    },
+    {
+      "path": "sdk/ontology/objects/SekaiShushuDomain.ts",
+      "sha256": "ee894b0df744745a69a0869a3d9e62db518ae2e1917e6e006248881068bf400c"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}

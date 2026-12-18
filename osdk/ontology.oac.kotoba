@@ -1,0 +1,136 @@
+; Pure Kotoba S-form Companion Ontology for kotoba-lang/kami-engine
+; Conforms to kotoba/oac/v1 S-form (zero EDN reader tags, Data != Authority).
+; Primary executable OSDK SSOT: osdk/ontology.mts + osdk/runtime.mts
+
+(ontology kotoba.lang.kamiengineontology.ontology
+  (:version 1)
+  (:schema-version "kotoba/oac/v1")
+  (:status :active-companion)
+  (:verification-state :confirmed)
+  (:as-of "2026-12-16")
+  (:authority "kotoba-lang/kami-engine")
+  (:iri-base "https://itonami.cloud/ns/kami-engine-ontology#")
+  (:imports ["lang/ontology-as-code.kotoba" "west-manifest/docs/process-cycle/ontology/oac/governance-core.kotoba" "itonami/ontology/oac-keisan-shushu.kotoba"])
+
+  (class :kami-engine-ontology/KamiSceneFixture
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :confirmed)
+    (:primary-key :kami-engine-ontology/fixtureId)
+    (:required [:kami-engine-ontology/fixtureId :kami-engine-ontology/fixturePath :kami-engine-ontology/format :kami-engine-ontology/isParityTested :kami-engine-ontology/lastModified :kami-engine-ontology/adapterId :kami-engine-ontology/ledgerEntryId])
+    (:invariant "Every scene fixture must have a valid format and a resolvable fixturePath within the repository tree.")
+    (:meaning "Simulation Asset"))
+
+  (class :kami-engine-ontology/AdapterTarget
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :confirmed)
+    (:primary-key :kami-engine-ontology/adapterId)
+    (:required [:kami-engine-ontology/adapterId :kami-engine-ontology/adapterName :kami-engine-ontology/backendType :kami-engine-ontology/repositoryRef :kami-engine-ontology/isActive :kami-engine-ontology/registeredAt :kami-engine-ontology/contractId])
+    (:invariant "An adapter target must not declare a source path inside this repository; all native runtimes live in external adapter repositories.")
+    (:meaning "External Runtime Boundary"))
+
+  (class :kami-engine-ontology/KamiContractArtifact
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :confirmed)
+    (:primary-key :kami-engine-ontology/contractId)
+    (:required [:kami-engine-ontology/contractId :kami-engine-ontology/contractPath :kami-engine-ontology/contractType :kami-engine-ontology/isConsistent :kami-engine-ontology/lastVerified :kami-engine-ontology/adrId :kami-engine-ontology/scriptId])
+    (:invariant "A contract artifact is only considered consistent when wit_test.cljk confirms EDN IDL, WIT, and host import map agreement.")
+    (:meaning "Interface Contract"))
+
+  (class :kami-engine-ontology/KamiGameScript
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :confirmed)
+    (:primary-key :kami-engine-ontology/scriptId)
+    (:required [:kami-engine-ontology/scriptId :kami-engine-ontology/scriptPath :kami-engine-ontology/gameName :kami-engine-ontology/runtimeTarget :kami-engine-ontology/isPlayable])
+    (:invariant "A game script must declare a valid runtimeTarget and, if isPlayable is true, must have a corresponding deps.edn manifest.")
+    (:meaning "Executable Game Logic"))
+
+  (class :kami-engine-ontology/KamiArchitectureDecision
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :confirmed)
+    (:primary-key :kami-engine-ontology/adrId)
+    (:required [:kami-engine-ontology/adrId :kami-engine-ontology/adrTitle :kami-engine-ontology/decisionStatus :kami-engine-ontology/affectedModules :kami-engine-ontology/isSuperseded :kami-engine-ontology/decidedAt])
+    (:invariant "An ADR with decisionStatus accepted must not be marked isSuperseded without a replacement ADR of equal or higher number.")
+    (:meaning "Governance Record"))
+
+  (class :kami-engine-ontology/KamiMigrationLedgerEntry
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :confirmed)
+    (:primary-key :kami-engine-ontology/ledgerEntryId)
+    (:required [:kami-engine-ontology/ledgerEntryId :kami-engine-ontology/sourceModule :kami-engine-ontology/targetModule :kami-engine-ontology/migrationPhase :kami-engine-ontology/isVerified :kami-engine-ontology/completedAt])
+    (:invariant "A migration entry cannot reach the complete phase unless isVerified is true and evidence files exist in docs/evidence/.")
+    (:meaning "Migration Tracker"))
+
+  (relation :kami-engine-ontology/adapterConsumesFixture
+    (:from :kami-engine-ontology/AdapterTarget)
+    (:to :kami-engine-ontology/KamiSceneFixture)
+    (:foreign-key :kami-engine-ontology/adapterId))
+
+  (relation :kami-engine-ontology/contractGovernsAdapter
+    (:from :kami-engine-ontology/KamiContractArtifact)
+    (:to :kami-engine-ontology/AdapterTarget)
+    (:foreign-key :kami-engine-ontology/contractId))
+
+  (relation :kami-engine-ontology/adrGovernsModule
+    (:from :kami-engine-ontology/KamiArchitectureDecision)
+    (:to :kami-engine-ontology/KamiContractArtifact)
+    (:foreign-key :kami-engine-ontology/adrId))
+
+  (relation :kami-engine-ontology/migrationEntryTracksFixture
+    (:from :kami-engine-ontology/KamiMigrationLedgerEntry)
+    (:to :kami-engine-ontology/KamiSceneFixture)
+    (:foreign-key :kami-engine-ontology/ledgerEntryId))
+
+  (relation :kami-engine-ontology/gameScriptUsesContract
+    (:from :kami-engine-ontology/KamiGameScript)
+    (:to :kami-engine-ontology/KamiContractArtifact)
+    (:foreign-key :kami-engine-ontology/scriptId))
+
+  (cross-relation :kami-engine-ontology/kamiEngineOntologyToRepositoryAnchor
+    (:from :kami-engine-ontology/KamiSceneFixture)
+    (:target-ontology "west-manifest.governance-core")
+    (:to :gov/RepositoryAnchor)
+    (:foreign-key :kami-engine-ontology/repositoryAnchorId))
+
+  (cross-relation :kami-engine-ontology/kamiEngineOntologyToCanonicalParent
+    (:from :kami-engine-ontology/KamiSceneFixture)
+    (:target-ontology "itonami.oac.keisan.shushu")
+    (:to :oac/SekaiShushuDomain)
+    (:foreign-key :kami-engine-ontology/canonicalTargetId))
+
+  (action :kami-engine-ontology/register-adapter-target
+    (:target :kami-engine-ontology/AdapterTarget)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Register a new native or backend adapter target in the adapter registry, specifying backend type and external repository reference."))
+
+  (action :kami-engine-ontology/verify-contract-consistency
+    (:target :kami-engine-ontology/KamiContractArtifact)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Run scripts/wit_test.cljk to check that the EDN IDL, generated WIT, and kami-clj builtin host import map agree, updating the isConsistent flag."))
+
+  (action :kami-engine-ontology/promote-migration-phase
+    (:target :kami-engine-ontology/KamiMigrationLedgerEntry)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Advance a migration ledger entry to the next phase (planned → in-progress → verified → complete) after evidence verification."))
+
+  (action :kami-engine-ontology/mark-fixture-parity-tested
+    (:target :kami-engine-ontology/KamiSceneFixture)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Flag a scene fixture as parity-tested after it passes cross-platform validation across WebGPU, CLJ-JVM, and WASM targets."))
+
+  (action :kami-engine-ontology/deprecate-architecture-decision
+    (:target :kami-engine-ontology/KamiArchitectureDecision)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Mark an ADR as deprecated or superseded when a newer decision replaces it, recording the replacement relationship."))
+
+)
