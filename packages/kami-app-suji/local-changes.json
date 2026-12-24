@@ -3,8 +3,8 @@
   "files": {
     "deps.edn": {
       "imported-sha256": "0f884fb5ab359bdea5b902a396a1d13d04133902289a44d3517538b7a770d247",
-      "sha256": "ef6a1a9351b8620ff35974fdd8c4b4369f6adf28a9b713854af20575a020a485",
-      "reason": "JVM-only Maven dependencies and aliases are removed (dep org.clojure/clojure, alias :cljs, alias :test reduced to :extra-paths, alias :lint): the official CD/CI path is Amu selfhost and Kotoba native, and any other runner is an oracle that is not part of the package."
+      "sha256": "2214b910e62394f9af835c9a7f71b62c9756b3a27c26088cee883a2b000bafb7",
+      "reason": "JVM-only Maven dependencies and aliases are removed (dep org.clojure/clojure, alias :cljs, alias :test reduced to :extra-paths, alias :lint): the official CD/CI path is Amu selfhost and Kotoba native, and any other runner is an oracle that is not part of the package. AWAI-3514: every kotoba library comes from one commit of the monorepo and excludes its transitive kotoba libraries, because their own coordinates cannot be resolved together. The same change is in cloud-itonami/app-itonami-suji."
     },
     "src/main/kami/app_suji/theme.cljk": {
       "imported-sha256": "fe9108fd45128ddad9eb5b5389473dbb6ac2a3d5d05f0713ade3f9706fb33eea",
@@ -20,6 +20,21 @@
       "imported-sha256": "98a20b2d203d1c32442c136048e2056ea35c4f9b02ca121d2bba2d0dda7c05b6",
       "sha256": "cb5ef4b90b8298378c9bd4b8c149ceb63e56143f95b867ca40a3c98ad0239b22",
       "reason": "AWAI-3514: on a phone the grid no longer grows to the width of the widest table, and the heading has the same margin as the page. The same change is in cloud-itonami/app-itonami-suji."
+    },
+    "nbb.edn": {
+      "imported-sha256": "1b1f8b7adebcdda7199e8735b262e23eac948d99242277ee0112df659768b1d4",
+      "sha256": "4f605c7eb1c1a28ff9e380877f02402cb14d5032cd0411f69f45874b77275017",
+      "reason": "AWAI-3514: every kotoba library comes from one commit of the monorepo and excludes its transitive kotoba libraries, because their own coordinates cannot be resolved together. The same change is in cloud-itonami/app-itonami-suji."
+    },
+    "package.json": {
+      "imported-sha256": "d1cfa1fdd4457b8f78c78eae5155b1aa759b527b0cc2086633c60fca63443e2f",
+      "sha256": "d87eec2671f71ecc7bdf26f555c52a09e9d476efd638e072efe390df45b67809",
+      "reason": "AWAI-3514: every kotoba library comes from one commit of the monorepo and excludes its transitive kotoba libraries, because their own coordinates cannot be resolved together. The same change is in cloud-itonami/app-itonami-suji."
+    },
+    "README.md": {
+      "imported-sha256": "05ab0781fd6c3ec8232e296dae24fdba9f245fe04c6ae29277a84202cf03cb67",
+      "sha256": "b52a6755fbce32bed1844fe342d4f2453ec68dfbce52577e6ddb1e2d52cc49b6",
+      "reason": "AWAI-3514: the test commands and their result of 2026-12-25."
     }
   }
 }
