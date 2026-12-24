@@ -58,8 +58,8 @@ PW_CHANNEL=chrome npm run verify:browser
 
 | 何を | どう | 結果 |
 |---|---|---|
-| 純 `.cljc` の view / scene / coverage / route | `kbb -M:test` | 71 tests / 1,611 assertions |
-| 同じものを **ClojureScript で** | `npm run check:cljs` | 67 tests / 1,595 assertions |
+| 純 `.cljc` の view / scene / coverage / route | `npm run check` | 70 tests / 1,809 assertions (2026-12-25) |
+| 同じものを **ClojureScript で** | `npm run check:cljs` | 同じ |
 | 実ブラウザ | `scripts/verify-browser.cljk` | 58 checks（ローカルと公開 URL） |
 | lint | `kbb -M:lint` | 0 errors / 0 warnings |
 

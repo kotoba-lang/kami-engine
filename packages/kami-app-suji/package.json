@@ -4,12 +4,12 @@
   "private": true,
   "scripts": {
     "release": "rm -rf public/js && mkdir -p public/js && amu compile --target wasm32-browser app",
-    "check": "kbb -M:test",
-    "check:cljs": "kbb --backend sci --classpath \"$(kbb -Spath):test\" scripts/nbb_test.cljk",
-    "page": "kbb --backend sci --classpath \"$(kbb -Spath)\" scripts/gen-page.cljk",
-    "page:check": "kbb --backend sci --classpath \"$(kbb -Spath)\" scripts/gen-page.cljk --check",
-    "verify:browser": "kbb --backend sci --classpath \"$(kbb -Spath)\" scripts/verify-browser.cljk",
-    "publish:pages": "kbb --backend sci --classpath \"$(kbb -Spath)\" scripts/publish-pages.cljk"
+    "check": "npm run check:cljs",
+    "check:cljs": "KBB_NO_STDLIB=1 kbb --backend sci --classpath \"$(clojure -Spath):test\" scripts/nbb_test.cljk",
+    "page": "KBB_NO_STDLIB=1 kbb --backend sci --classpath \"$(clojure -Spath)\" scripts/gen-page.cljk",
+    "page:check": "KBB_NO_STDLIB=1 kbb --backend sci --classpath \"$(clojure -Spath)\" scripts/gen-page.cljk --check",
+    "verify:browser": "KBB_NO_STDLIB=1 kbb --backend sci --classpath \"$(clojure -Spath)\" scripts/verify-browser.cljk",
+    "publish:pages": "KBB_NO_STDLIB=1 kbb --backend sci --classpath \"$(clojure -Spath)\" scripts/publish-pages.cljk"
   },
   "dependencies": {
     "react": "18.2.0",
