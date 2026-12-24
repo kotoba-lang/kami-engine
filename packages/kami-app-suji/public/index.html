@@ -2671,10 +2671,11 @@ body { padding-bottom: env(safe-area-inset-bottom); }
 .dads-button,.dads-accordion__summary,.dads-input-text__input,.dads-textarea__textarea,.dads-checkbox { min-height: 44px; }
 body { padding-left: env(safe-area-inset-left,0px); padding-right: env(safe-area-inset-right,0px); padding-bottom: env(safe-area-inset-bottom,0px); }
 
-.suji-shell { display:grid; grid-template-rows:auto 1fr; min-height:100dvh; }
+.suji-shell { display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:auto 1fr; min-height:100dvh; }
+.suji-shell > header { padding:var(--hig-spacing-3) var(--hig-spacing-4) 0; }
 .suji-main  { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(320px,0.85fr);
               gap:var(--hig-spacing-4); padding:var(--hig-spacing-4); align-items:start; }
-@media (max-width:900px) { .suji-main { grid-template-columns:1fr; } }
+@media (max-width:900px) { .suji-main { grid-template-columns:minmax(0,1fr); } }
 .suji-stage { position:relative; aspect-ratio:4/3; min-height:320px; width:100%;
               border-radius:var(--hig-radius-md); overflow:hidden;
               background:var(--hig-color-background-secondary); }
@@ -2683,12 +2684,12 @@ body { padding-left: env(safe-area-inset-left,0px); padding-right: env(safe-area
                 inset-inline-start:var(--hig-spacing-2);
                 font-size:var(--hig-text-caption2-font-size);
                 color:var(--hig-color-label-secondary); }
-.suji-readout { display:grid; gap:var(--hig-spacing-3); }
+.suji-readout { display:grid; grid-template-columns:minmax(0,1fr); gap:var(--hig-spacing-3); }
 .suji-figure  { font-size:var(--hig-text-title1-font-size); font-weight:600;
                 color:var(--hig-color-label-primary); }
 .suji-unit    { font-size:var(--hig-text-footnote-font-size);
                 color:var(--hig-color-label-secondary); }
-.suji-control { display:grid; gap:var(--hig-spacing-1); }
+.suji-control { display:grid; grid-template-columns:minmax(0,1fr); gap:var(--hig-spacing-1); }
 .suji-control input[type=range] { width:100%; accent-color:var(--hig-color-accent); }
 .suji-bar     { height:var(--hig-spacing-2); border-radius:var(--hig-radius-xs);
                 background:var(--hig-color-fill-tertiary); overflow:hidden; }

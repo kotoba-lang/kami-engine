@@ -5,6 +5,21 @@
       "imported-sha256": "0f884fb5ab359bdea5b902a396a1d13d04133902289a44d3517538b7a770d247",
       "sha256": "ef6a1a9351b8620ff35974fdd8c4b4369f6adf28a9b713854af20575a020a485",
       "reason": "JVM-only Maven dependencies and aliases are removed (dep org.clojure/clojure, alias :cljs, alias :test reduced to :extra-paths, alias :lint): the official CD/CI path is Amu selfhost and Kotoba native, and any other runner is an oracle that is not part of the package."
+    },
+    "src/main/kami/app_suji/theme.cljk": {
+      "imported-sha256": "fe9108fd45128ddad9eb5b5389473dbb6ac2a3d5d05f0713ade3f9706fb33eea",
+      "sha256": "2b742f75846d81b264c890e3cd386aae513cb1a430d9ff8dcf1056dc1c406751",
+      "reason": "AWAI-3514: on a phone the grid no longer grows to the width of the widest table, and the heading has the same margin as the page. The same change is in cloud-itonami/app-itonami-suji."
+    },
+    "public/index.html": {
+      "imported-sha256": "5790a5d7317fb1010201852006ba30a9089b108fe48db1a40fa54a76a44d30bf",
+      "sha256": "d27deaaf6694fb22ac52603fdbee33ca67ea5c1ffdaae3730cdd98a668fe0f85",
+      "reason": "AWAI-3514: on a phone the grid no longer grows to the width of the widest table, and the heading has the same margin as the page. The same change is in cloud-itonami/app-itonami-suji."
+    },
+    "public/404.html": {
+      "imported-sha256": "98a20b2d203d1c32442c136048e2056ea35c4f9b02ca121d2bba2d0dda7c05b6",
+      "sha256": "cb5ef4b90b8298378c9bd4b8c149ceb63e56143f95b867ca40a3c98ad0239b22",
+      "reason": "AWAI-3514: on a phone the grid no longer grows to the width of the widest table, and the heading has the same margin as the page. The same change is in cloud-itonami/app-itonami-suji."
     }
   }
 }
