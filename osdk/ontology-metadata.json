@@ -591,6 +591,650 @@
       "rid": "ri.action.promote-migration-phase",
       "status": "ACTIVE"
     },
+    "record-cybernetics-feedback-evaluation": {
+      "apiName": "record-cybernetics-feedback-evaluation",
+      "description": "Record a strictly proposal-only cybernetics negative-feedback evaluation under awai.cybernetics-feedback.v1 (grantsAuthority: false, dataEqualsAuthority: false, maxStartsWhenHeld: 0).",
+      "displayName": "Record Cybernetics Feedback Evaluation",
+      "operations": [
+        {
+          "objectTypeApiName": "CyberneticsFeedbackEvaluation",
+          "type": "createObject"
+        }
+      ],
+      "parameters": {
+        "actorLayer": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ActorLayer",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "S1-3-operational",
+                    "value": "S1-3-operational"
+                  },
+                  {
+                    "displayName": "S4-policy-design",
+                    "value": "S4-policy-design"
+                  },
+                  {
+                    "displayName": "S5-owner-gate",
+                    "value": "S5-owner-gate"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "canonicalTargetId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "CanonicalTargetId",
+          "required": false,
+          "typeClasses": []
+        },
+        "contractId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ContractId",
+          "required": true,
+          "typeClasses": []
+        },
+        "createdAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "CreatedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "dataEqualsAuthority": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "DataEqualsAuthority",
+          "required": true,
+          "typeClasses": []
+        },
+        "decision": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "Decision",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "propose-adjust",
+                    "value": "propose-adjust"
+                  },
+                  {
+                    "displayName": "no-op-deadband",
+                    "value": "no-op-deadband"
+                  },
+                  {
+                    "displayName": "hold",
+                    "value": "hold"
+                  },
+                  {
+                    "displayName": "revert-baseline",
+                    "value": "revert-baseline"
+                  },
+                  {
+                    "displayName": "fail-closed-block",
+                    "value": "fail-closed-block"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "delaySteps": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "DelaySteps",
+          "required": true,
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "EgressPermitted",
+          "required": true,
+          "typeClasses": []
+        },
+        "error": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "Error",
+          "required": true,
+          "typeClasses": []
+        },
+        "evaluatedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "EvaluatedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "evaluationId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "EvaluationId",
+          "required": true,
+          "typeClasses": []
+        },
+        "executionMode": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ExecutionMode",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "governanceStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "GovernanceStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "admitted",
+                    "value": "admitted"
+                  },
+                  {
+                    "displayName": "passed",
+                    "value": "passed"
+                  },
+                  {
+                    "displayName": "recorded",
+                    "value": "recorded"
+                  },
+                  {
+                    "displayName": "blocked",
+                    "value": "blocked"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "grantsAuthority": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "GrantsAuthority",
+          "required": true,
+          "typeClasses": []
+        },
+        "initiativeScope": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "InitiativeScope",
+          "required": true,
+          "typeClasses": []
+        },
+        "inputsDigest": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "InputsDigest",
+          "required": true,
+          "typeClasses": []
+        },
+        "loopGain": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "LoopGain",
+          "required": true,
+          "typeClasses": []
+        },
+        "loopId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "LoopId",
+          "required": true,
+          "typeClasses": []
+        },
+        "maxStartsProposal": {
+          "dataType": {
+            "type": "integer"
+          },
+          "description": "",
+          "displayName": "MaxStartsProposal",
+          "required": true,
+          "typeClasses": []
+        },
+        "maxStartsWhenHeld": {
+          "dataType": {
+            "type": "integer"
+          },
+          "description": "",
+          "displayName": "MaxStartsWhenHeld",
+          "required": true,
+          "typeClasses": []
+        },
+        "measured": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "Measured",
+          "required": true,
+          "typeClasses": []
+        },
+        "nextActuating": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "NextActuating",
+          "required": true,
+          "typeClasses": []
+        },
+        "observedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "ObservedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "ontologyVerificationState": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "OntologyVerificationState",
+          "required": false,
+          "typeClasses": []
+        },
+        "policyVersion": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "PolicyVersion",
+          "required": true,
+          "typeClasses": []
+        },
+        "preserveValidTrees": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "PreserveValidTrees",
+          "required": true,
+          "typeClasses": []
+        },
+        "proposalOnly": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "ProposalOnly",
+          "required": true,
+          "typeClasses": []
+        },
+        "proposedDelta": {
+          "dataType": {
+            "type": "double"
+          },
+          "description": "",
+          "displayName": "ProposedDelta",
+          "required": true,
+          "typeClasses": []
+        },
+        "proposedWipOrRate": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ProposedWipOrRate",
+          "required": true,
+          "typeClasses": []
+        },
+        "reasonsJson": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ReasonsJson",
+          "required": true,
+          "typeClasses": []
+        },
+        "repositoryAnchorId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "RepositoryAnchorId",
+          "required": false,
+          "typeClasses": []
+        },
+        "requiresOwner": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "RequiresOwner",
+          "required": true,
+          "typeClasses": []
+        },
+        "revertedToBaseline": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "RevertedToBaseline",
+          "required": true,
+          "typeClasses": []
+        },
+        "rewardGovernanceStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "RewardGovernanceStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "keep-baseline",
+                    "value": "keep-baseline"
+                  },
+                  {
+                    "displayName": "adopt-trial",
+                    "value": "adopt-trial"
+                  },
+                  {
+                    "displayName": "revert-baseline",
+                    "value": "revert-baseline"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "schemaVersion": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "SchemaVersion",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "awai.cybernetics-feedback.v1",
+                    "value": "awai.cybernetics-feedback.v1"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "scope": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "Scope",
+          "required": true,
+          "typeClasses": []
+        },
+        "stabilityProduct": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "StabilityProduct",
+          "required": true,
+          "typeClasses": []
+        },
+        "stabilityStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "StabilityStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "stable",
+                    "value": "stable"
+                  },
+                  {
+                    "displayName": "unverified",
+                    "value": "unverified"
+                  },
+                  {
+                    "displayName": "unstable-sign",
+                    "value": "unstable-sign"
+                  },
+                  {
+                    "displayName": "oscillation-risk",
+                    "value": "oscillation-risk"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "target": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "Target",
+          "required": true,
+          "typeClasses": []
+        },
+        "unmeasuredFieldsJson": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "UnmeasuredFieldsJson",
+          "required": true,
+          "typeClasses": []
+        },
+        "updatedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "UpdatedAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "validationDigest": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ValidationDigest",
+          "required": true,
+          "typeClasses": []
+        },
+        "varietyStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "VarietyStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "sufficient",
+                    "value": "sufficient"
+                  },
+                  {
+                    "displayName": "insufficient-variety",
+                    "value": "insufficient-variety"
+                  },
+                  {
+                    "displayName": "unverified",
+                    "value": "unverified"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "vsmLayer": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "VsmLayer",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "S1-3-operational",
+                    "value": "S1-3-operational"
+                  },
+                  {
+                    "displayName": "S4-policy-design",
+                    "value": "S4-policy-design"
+                  },
+                  {
+                    "displayName": "S5-owner-gate",
+                    "value": "S5-owner-gate"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "wellbecomingBoundaryStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "WellbecomingBoundaryStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "not-applicable",
+                    "value": "not-applicable"
+                  },
+                  {
+                    "displayName": "compliant",
+                    "value": "compliant"
+                  },
+                  {
+                    "displayName": "violated",
+                    "value": "violated"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        }
+      },
+      "rid": "ri.action.record-cybernetics-feedback-evaluation",
+      "status": "ACTIVE"
+    },
     "register-adapter-target": {
       "apiName": "register-adapter-target",
       "description": "Register a new native or backend adapter target in the adapter registry, specifying backend type and external repository reference.",
@@ -1341,6 +1985,974 @@
       },
       "sharedPropertyTypeMapping": {}
     },
+    "CyberneticsFeedbackEvaluation": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "gov.DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "feedbackLoop",
+          "cardinality": "ONE",
+          "displayName": "feedbackLoop",
+          "foreignKeyPropertyApiName": "loopId",
+          "linkTypeRid": "ri.CyberneticsFeedbackLoop.cybernetics-loop-has-evaluation.CyberneticsFeedbackEvaluation",
+          "objectTypeApiName": "CyberneticsFeedbackLoop",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "CyberneticsFeedbackEvaluation",
+        "datasources": [],
+        "description": "Proposal-only negative-feedback evaluation under awai.cybernetics-feedback.v1 binding JUN-1250 stability, Ashby variety, JUN-1841 baseline rollback, and AWAI-4546 wellbecoming boundaries. Numeric fields that may be unmeasured are stored as strings.",
+        "displayName": "Cybernetics Feedback Evaluation",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "evaluationId",
+        "properties": {
+          "actorLayer": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ActorLayer",
+            "rid": "ri.CyberneticsFeedbackEvaluation.actorLayer",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "canonicalTargetId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "CanonicalTargetId",
+            "rid": "ri.CyberneticsFeedbackEvaluation.canonicalTargetId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "contractId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ContractId",
+            "rid": "ri.CyberneticsFeedbackEvaluation.contractId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.CyberneticsFeedbackEvaluation.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "dataEqualsAuthority": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "DataEqualsAuthority",
+            "rid": "ri.CyberneticsFeedbackEvaluation.dataEqualsAuthority",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "decision": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "Decision",
+            "rid": "ri.CyberneticsFeedbackEvaluation.decision",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "delaySteps": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "DelaySteps",
+            "rid": "ri.CyberneticsFeedbackEvaluation.delaySteps",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.CyberneticsFeedbackEvaluation.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "error": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "Error",
+            "rid": "ri.CyberneticsFeedbackEvaluation.error",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "evaluatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "EvaluatedAt",
+            "rid": "ri.CyberneticsFeedbackEvaluation.evaluatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "evaluationId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "EvaluationId",
+            "rid": "ri.CyberneticsFeedbackEvaluation.evaluationId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.CyberneticsFeedbackEvaluation.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.CyberneticsFeedbackEvaluation.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "grantsAuthority": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "GrantsAuthority",
+            "rid": "ri.CyberneticsFeedbackEvaluation.grantsAuthority",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "initiativeScope": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "InitiativeScope",
+            "rid": "ri.CyberneticsFeedbackEvaluation.initiativeScope",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "inputsDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "InputsDigest",
+            "rid": "ri.CyberneticsFeedbackEvaluation.inputsDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "loopGain": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "LoopGain",
+            "rid": "ri.CyberneticsFeedbackEvaluation.loopGain",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "loopId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "LoopId",
+            "rid": "ri.CyberneticsFeedbackEvaluation.loopId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "maxStartsProposal": {
+            "dataType": {
+              "type": "integer"
+            },
+            "displayName": "MaxStartsProposal",
+            "rid": "ri.CyberneticsFeedbackEvaluation.maxStartsProposal",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "maxStartsWhenHeld": {
+            "dataType": {
+              "type": "integer"
+            },
+            "displayName": "MaxStartsWhenHeld",
+            "rid": "ri.CyberneticsFeedbackEvaluation.maxStartsWhenHeld",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "measured": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "Measured",
+            "rid": "ri.CyberneticsFeedbackEvaluation.measured",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "nextActuating": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "NextActuating",
+            "rid": "ri.CyberneticsFeedbackEvaluation.nextActuating",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "observedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "ObservedAt",
+            "rid": "ri.CyberneticsFeedbackEvaluation.observedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "ontologyVerificationState": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "OntologyVerificationState",
+            "rid": "ri.CyberneticsFeedbackEvaluation.ontologyVerificationState",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "policyVersion": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "PolicyVersion",
+            "rid": "ri.CyberneticsFeedbackEvaluation.policyVersion",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "preserveValidTrees": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "PreserveValidTrees",
+            "rid": "ri.CyberneticsFeedbackEvaluation.preserveValidTrees",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "proposalOnly": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "ProposalOnly",
+            "rid": "ri.CyberneticsFeedbackEvaluation.proposalOnly",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "proposedDelta": {
+            "dataType": {
+              "type": "double"
+            },
+            "displayName": "ProposedDelta",
+            "rid": "ri.CyberneticsFeedbackEvaluation.proposedDelta",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "proposedWipOrRate": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ProposedWipOrRate",
+            "rid": "ri.CyberneticsFeedbackEvaluation.proposedWipOrRate",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "reasonsJson": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ReasonsJson",
+            "rid": "ri.CyberneticsFeedbackEvaluation.reasonsJson",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "repositoryAnchorId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "RepositoryAnchorId",
+            "rid": "ri.CyberneticsFeedbackEvaluation.repositoryAnchorId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "requiresOwner": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "RequiresOwner",
+            "rid": "ri.CyberneticsFeedbackEvaluation.requiresOwner",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "revertedToBaseline": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "RevertedToBaseline",
+            "rid": "ri.CyberneticsFeedbackEvaluation.revertedToBaseline",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "rewardGovernanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "RewardGovernanceStatus",
+            "rid": "ri.CyberneticsFeedbackEvaluation.rewardGovernanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "schemaVersion": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "SchemaVersion",
+            "rid": "ri.CyberneticsFeedbackEvaluation.schemaVersion",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "scope": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "Scope",
+            "rid": "ri.CyberneticsFeedbackEvaluation.scope",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "stabilityProduct": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "StabilityProduct",
+            "rid": "ri.CyberneticsFeedbackEvaluation.stabilityProduct",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "stabilityStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "StabilityStatus",
+            "rid": "ri.CyberneticsFeedbackEvaluation.stabilityStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "target": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "Target",
+            "rid": "ri.CyberneticsFeedbackEvaluation.target",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "unmeasuredFieldsJson": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "UnmeasuredFieldsJson",
+            "rid": "ri.CyberneticsFeedbackEvaluation.unmeasuredFieldsJson",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.CyberneticsFeedbackEvaluation.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.CyberneticsFeedbackEvaluation.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "varietyStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "VarietyStatus",
+            "rid": "ri.CyberneticsFeedbackEvaluation.varietyStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "vsmLayer": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "VsmLayer",
+            "rid": "ri.CyberneticsFeedbackEvaluation.vsmLayer",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "wellbecomingBoundaryStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "WellbecomingBoundaryStatus",
+            "rid": "ri.CyberneticsFeedbackEvaluation.wellbecomingBoundaryStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.CyberneticsFeedbackEvaluation",
+        "status": "ACTIVE",
+        "titleProperty": "evaluationId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
+    "CyberneticsFeedbackLoop": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "gov.DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "governedContract",
+          "cardinality": "ONE",
+          "displayName": "governedContract",
+          "foreignKeyPropertyApiName": "contractId",
+          "linkTypeRid": "ri.KamiContractArtifact.contract-governs-cybernetics-loop.CyberneticsFeedbackLoop",
+          "objectTypeApiName": "KamiContractArtifact",
+          "status": "ACTIVE"
+        },
+        {
+          "apiName": "cyberneticsEvaluations",
+          "cardinality": "MANY",
+          "displayName": "cyberneticsEvaluations",
+          "linkTypeRid": "ri.CyberneticsFeedbackLoop.cybernetics-loop-has-evaluation.CyberneticsFeedbackEvaluation",
+          "objectTypeApiName": "CyberneticsFeedbackEvaluation",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "CyberneticsFeedbackLoop",
+        "datasources": [],
+        "description": "Proposal-only feedback-loop configuration governed under awai.cybernetics-feedback.v1 (JUN-1876 / KOTOBA-1101). Data != Authority; grants no execution authority.",
+        "displayName": "Cybernetics Feedback Loop",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "loopId",
+        "properties": {
+          "canonicalTargetId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "CanonicalTargetId",
+            "rid": "ri.CyberneticsFeedbackLoop.canonicalTargetId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "contractId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ContractId",
+            "rid": "ri.CyberneticsFeedbackLoop.contractId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.CyberneticsFeedbackLoop.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "dampingFactor": {
+            "dataType": {
+              "type": "double"
+            },
+            "displayName": "DampingFactor",
+            "rid": "ri.CyberneticsFeedbackLoop.dampingFactor",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "dataEqualsAuthority": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "DataEqualsAuthority",
+            "rid": "ri.CyberneticsFeedbackLoop.dataEqualsAuthority",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "deadband": {
+            "dataType": {
+              "type": "double"
+            },
+            "displayName": "Deadband",
+            "rid": "ri.CyberneticsFeedbackLoop.deadband",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "delaySteps": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "DelaySteps",
+            "rid": "ri.CyberneticsFeedbackLoop.delaySteps",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.CyberneticsFeedbackLoop.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.CyberneticsFeedbackLoop.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.CyberneticsFeedbackLoop.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "grantsAuthority": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "GrantsAuthority",
+            "rid": "ri.CyberneticsFeedbackLoop.grantsAuthority",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "hysteresisBand": {
+            "dataType": {
+              "type": "double"
+            },
+            "displayName": "HysteresisBand",
+            "rid": "ri.CyberneticsFeedbackLoop.hysteresisBand",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "initiativeScope": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "InitiativeScope",
+            "rid": "ri.CyberneticsFeedbackLoop.initiativeScope",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "loopGain": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "LoopGain",
+            "rid": "ri.CyberneticsFeedbackLoop.loopGain",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "loopId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "LoopId",
+            "rid": "ri.CyberneticsFeedbackLoop.loopId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "maxStartsWhenHeld": {
+            "dataType": {
+              "type": "integer"
+            },
+            "displayName": "MaxStartsWhenHeld",
+            "rid": "ri.CyberneticsFeedbackLoop.maxStartsWhenHeld",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "maxStepDelta": {
+            "dataType": {
+              "type": "double"
+            },
+            "displayName": "MaxStepDelta",
+            "rid": "ri.CyberneticsFeedbackLoop.maxStepDelta",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "maxWipOrRate": {
+            "dataType": {
+              "type": "double"
+            },
+            "displayName": "MaxWipOrRate",
+            "rid": "ri.CyberneticsFeedbackLoop.maxWipOrRate",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "meadowsBand": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "MeadowsBand",
+            "rid": "ri.CyberneticsFeedbackLoop.meadowsBand",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "minWipOrRate": {
+            "dataType": {
+              "type": "double"
+            },
+            "displayName": "MinWipOrRate",
+            "rid": "ri.CyberneticsFeedbackLoop.minWipOrRate",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "ontologyVerificationState": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "OntologyVerificationState",
+            "rid": "ri.CyberneticsFeedbackLoop.ontologyVerificationState",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "polarity": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "Polarity",
+            "rid": "ri.CyberneticsFeedbackLoop.polarity",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "proposalOnly": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "ProposalOnly",
+            "rid": "ri.CyberneticsFeedbackLoop.proposalOnly",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "repositoryAnchorId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "RepositoryAnchorId",
+            "rid": "ri.CyberneticsFeedbackLoop.repositoryAnchorId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "schemaVersion": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "SchemaVersion",
+            "rid": "ri.CyberneticsFeedbackLoop.schemaVersion",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.CyberneticsFeedbackLoop.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.CyberneticsFeedbackLoop.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "vsmLayer": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "VsmLayer",
+            "rid": "ri.CyberneticsFeedbackLoop.vsmLayer",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.CyberneticsFeedbackLoop",
+        "status": "ACTIVE",
+        "titleProperty": "loopId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
     "KamiArchitectureDecision": {
       "implementsInterfaces": [],
       "implementsInterfaces2": {
@@ -1597,6 +3209,14 @@
           "foreignKeyPropertyApiName": "scriptId",
           "linkTypeRid": "ri.KamiGameScript.game-script-uses-contract.KamiContractArtifact",
           "objectTypeApiName": "KamiGameScript",
+          "status": "ACTIVE"
+        },
+        {
+          "apiName": "cyberneticsFeedbackLoops",
+          "cardinality": "MANY",
+          "displayName": "cyberneticsFeedbackLoops",
+          "linkTypeRid": "ri.KamiContractArtifact.contract-governs-cybernetics-loop.CyberneticsFeedbackLoop",
+          "objectTypeApiName": "CyberneticsFeedbackLoop",
           "status": "ACTIVE"
         }
       ],

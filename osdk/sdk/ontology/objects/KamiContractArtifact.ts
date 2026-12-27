@@ -4,6 +4,7 @@ import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
 import type { AdapterTarget } from './AdapterTarget.js';
 import type { KamiArchitectureDecision } from './KamiArchitectureDecision.js';
 import type { KamiGameScript } from './KamiGameScript.js';
+import type { CyberneticsFeedbackLoop } from './CyberneticsFeedbackLoop.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -37,6 +38,7 @@ export namespace KamiContractArtifact {
     | 'validationDigest';
 
   export interface Links {
+    readonly cyberneticsFeedbackLoops: CyberneticsFeedbackLoop.ObjectSet;
     readonly governedArtifacts: $SingleLinkAccessor<KamiArchitectureDecision>;
     readonly governingContracts: AdapterTarget.ObjectSet;
     readonly referencingScripts: $SingleLinkAccessor<KamiGameScript>;
@@ -184,6 +186,7 @@ export interface KamiContractArtifact extends $ObjectTypeDefinition {
       'gov.DomainGovernedArtifact': {};
     };
     links: {
+      cyberneticsFeedbackLoops: $ObjectMetadata.Link<CyberneticsFeedbackLoop, true>;
       governedArtifacts: $ObjectMetadata.Link<KamiArchitectureDecision, false>;
       governingContracts: $ObjectMetadata.Link<AdapterTarget, true>;
       referencingScripts: $ObjectMetadata.Link<KamiGameScript, false>;
