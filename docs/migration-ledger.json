@@ -22,12 +22,12 @@
   "native": "already native: .kotoba sources and the Amu gate runner and CI definition"
  },
  "counts": {
-  "tracked": 1461,
+  "tracked": 1465,
   "class": {
    "a": 248,
-   "c": 65,
+   "c": 68,
    "d": 125,
-   "keep": 423,
+   "keep": 424,
    "native": 89,
    "o": 511
   },
@@ -1421,12 +1421,12 @@
   },
   {
    "unit": "osdk",
-   "files": 36,
+   "files": 40,
    "classes": {
     "a": 4,
-    "c": 21,
+    "c": 24,
     "d": 1,
-    "keep": 8,
+    "keep": 9,
     "native": 2
    },
    "depends-on": [],
@@ -6119,6 +6119,12 @@
    "note": "unclassified extension"
   },
   {
+   "path": "osdk/cybernetics-feedback.mts",
+   "unit": "osdk",
+   "class": "keep",
+   "note": "unclassified extension"
+  },
+  {
    "path": "osdk/docs-manifest.oac.kotoba",
    "unit": "osdk",
    "class": "native"
@@ -6204,6 +6210,11 @@
    "class": "c"
   },
   {
+   "path": "osdk/sdk/ontology/actions/recordCyberneticsFeedbackEvaluation.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
    "path": "osdk/sdk/ontology/actions/registerAdapterTarget.ts",
    "unit": "osdk",
    "class": "c"
@@ -6235,6 +6246,16 @@
   },
   {
    "path": "osdk/sdk/ontology/objects/AdapterTarget.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/objects/CyberneticsFeedbackEvaluation.ts",
+   "unit": "osdk",
+   "class": "c"
+  },
+  {
+   "path": "osdk/sdk/ontology/objects/CyberneticsFeedbackLoop.ts",
    "unit": "osdk",
    "class": "c"
   },
