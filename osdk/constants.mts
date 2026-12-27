@@ -31,6 +31,7 @@ export const SDK_PACKAGE_NAME = "@itonami/kami-engine-ontology-osdk/1" as const;
 export const GREEN_CROSS_ADR = "ADR-2608130100" as const;
 export const CREDENTIAL_CARDS_ADR = "ADR-0093" as const;
 export const RESERVED_YATAVERSE_PORT = 8788 as const;
+export const CYBERNETICS_FEEDBACK_SCHEMA = "awai.cybernetics-feedback.v1" as const;
 
 export const EXECUTION_MODES = ["VALIDATE_ONLY", "VALIDATE_AND_EXECUTE"] as const;
 export type ExecutionMode = (typeof EXECUTION_MODES)[number];
@@ -44,7 +45,9 @@ export const OBJECT_TYPE_PRIMARY_KEYS = {
   "KamiContractArtifact": "contractId",
   "KamiGameScript": "scriptId",
   "KamiArchitectureDecision": "adrId",
-  "KamiMigrationLedgerEntry": "ledgerEntryId"
+  "KamiMigrationLedgerEntry": "ledgerEntryId",
+  "CyberneticsFeedbackLoop": "loopId",
+  "CyberneticsFeedbackEvaluation": "evaluationId"
 } as const;
 export const ACTION_BINDINGS = {
   "register-adapter-target": {
@@ -66,6 +69,10 @@ export const ACTION_BINDINGS = {
   "deprecate-architecture-decision": {
     "objectType": "KamiArchitectureDecision",
     "primaryKey": "adrId"
+  },
+  "record-cybernetics-feedback-evaluation": {
+    "objectType": "CyberneticsFeedbackEvaluation",
+    "primaryKey": "evaluationId"
   }
 } as const;
 export type ActionApiName = keyof typeof ACTION_BINDINGS;

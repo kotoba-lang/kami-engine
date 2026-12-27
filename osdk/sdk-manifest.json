@@ -1,10 +1,10 @@
 {
   "ontologyRid": "ri.ontology.main.ontology.kotoba-lang-kami-engine-v1",
   "ontologyApiName": "kotobaLangKamiEngine",
-  "ontologySha256": "b0163f597a1953b8cbd0e7698280ee450e8fcd7086e26590ff58df52c2ce64a2",
-  "ontologyMetadataSha256": "d9435d9a2073eb047f212ed2e4ed5ecb3745a18705a4e2184d8acf668473b0f5",
-  "sdkTreeSha256": "ae832a32c496406da745d185f50ee1ab27be23b647f4764b06e4f637a9a80007",
-  "fileCount": 21,
+  "ontologySha256": "f0db393c958f4136aaf94549cd479cf69152a2b872f1d33e9d4507b5d33d6a02",
+  "ontologyMetadataSha256": "c7662216a29b5ece3275b50d292a40f8b4fede857bb8312f4068e46ef46d984a",
+  "sdkTreeSha256": "276c9152ac28f54e68d2d17703f4ca66b16c68a49deadb98abbaf2703f2c51df",
+  "fileCount": 24,
   "files": [
     {
       "path": "sdk/OntologyMetadata.ts",
@@ -12,11 +12,11 @@
     },
     {
       "path": "sdk/index.ts",
-      "sha256": "f8fd16a70fdf3c14a1ba3289c3d4157c20a3e846a6e187abfaa9c696ea5e9f64"
+      "sha256": "9e88064b70088a29df99058fbda2838700ead7e79a9fc58c05f2df9ba67a7ce1"
     },
     {
       "path": "sdk/ontology/actions.ts",
-      "sha256": "c6e12510f596007d7ad9f7a0d4917a633e232065005e0a034ca8af01613a68f9"
+      "sha256": "e429311ed696debe6f08bc71c9cc339ca1b8e22f048e41d345b07eed36312753"
     },
     {
       "path": "sdk/ontology/actions/deprecateArchitectureDecision.ts",
@@ -29,6 +29,10 @@
     {
       "path": "sdk/ontology/actions/promoteMigrationPhase.ts",
       "sha256": "0d046c36077681b75c1c0664339d3e9f207691191b310979cd29edffb491883b"
+    },
+    {
+      "path": "sdk/ontology/actions/recordCyberneticsFeedbackEvaluation.ts",
+      "sha256": "c61591c13da1a332563fc5097f7c0aac5ac06cc7138966e33d5762497d2ba6c2"
     },
     {
       "path": "sdk/ontology/actions/registerAdapterTarget.ts",
@@ -52,11 +56,19 @@
     },
     {
       "path": "sdk/ontology/objects.ts",
-      "sha256": "c1a90757d51cf5a3fd1a7e4acf6ca356fdc82170b5b8a4aef925c77a13f76f0f"
+      "sha256": "316212fe31fe8ffab76be24f7a7ee9d89c474f37b0747690c50bc93fcfbfacba"
     },
     {
       "path": "sdk/ontology/objects/AdapterTarget.ts",
       "sha256": "4c80b02d10d52d2355dff21eb30fe937eb7b75564e6c4dd6faddcf96cecdef3b"
+    },
+    {
+      "path": "sdk/ontology/objects/CyberneticsFeedbackEvaluation.ts",
+      "sha256": "471cd5abf8cd9b5250a33391580d72ed8641c0afef66362b5a3a25404091b9a5"
+    },
+    {
+      "path": "sdk/ontology/objects/CyberneticsFeedbackLoop.ts",
+      "sha256": "99b586a0bd84b1ba5ae5782ee7cd1b5a6b9d63a328699f65bab55c10588ef209"
     },
     {
       "path": "sdk/ontology/objects/KamiArchitectureDecision.ts",
@@ -64,7 +76,7 @@
     },
     {
       "path": "sdk/ontology/objects/KamiContractArtifact.ts",
-      "sha256": "32d9e943c5020322125b78cc5405dd0cbd085f2623e4adfe21a23fee300743ab"
+      "sha256": "55c7fab3f8894174ad58b2672135be060a652dbfe3f2b5d4e86efadc48254069"
     },
     {
       "path": "sdk/ontology/objects/KamiGameScript.ts",

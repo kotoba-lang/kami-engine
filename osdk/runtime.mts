@@ -5,6 +5,7 @@ import { createClient, type Client } from "@osdk/client";
 import {
   ACTION_BINDINGS,
   CREDENTIAL_CARDS_ADR,
+  CYBERNETICS_FEEDBACK_SCHEMA,
   GREEN_CROSS_ADR,
   OBJECT_TYPE_PRIMARY_KEYS,
   ONTOLOGY_API_NAME,
@@ -15,6 +16,31 @@ import {
   type ActionApiName,
   type ExecutionMode,
 } from "./constants.mts";
+import {
+  CYBERNETICS_FEEDBACK_MAX_OBSERVATION_AGE_MS,
+  CYBERNETICS_FEEDBACK_MAX_STARTS_WHEN_HELD,
+  CYBERNETICS_FEEDBACK_POLICY_SCOPE,
+  CYBERNETICS_FEEDBACK_SCOPE,
+  CYBERNETICS_FEEDBACK_STABILITY_PRODUCT_LIMIT,
+  CYBERNETICS_FEEDBACK_VERSION,
+  FORBIDDEN_WELLBECOMING_FIELD_TOKENS,
+  VSM_LAYERS,
+  buildCyberneticsEvaluationActionParams,
+  evaluateCyberneticsFeedback,
+  type CyberneticsDecision,
+  type CyberneticsEvaluationActionParamsOptions,
+  type CyberneticsFeedbackInput,
+  type CyberneticsFeedbackResult,
+  type LoopPolarity,
+  type MeasurementState,
+  type RewardGovernanceInput,
+  type RewardGovernanceStatus,
+  type StabilityStatus,
+  type VarietyStatus,
+  type VsmLayer,
+  type WellbecomingBoundaryStatus,
+  type WellbecomingSlowdownInput,
+} from "./cybernetics-feedback.mts";
 import { $Actions, $Interfaces, $Objects, $ontologyRid } from "./sdk/dist/index.js";
 
 const osdkDir = import.meta.dirname;
@@ -42,7 +68,38 @@ const FORBIDDEN_CREDENTIAL_KEYS = new Set([
   "cookie",
 ]);
 
-export { $Actions, $Interfaces, $Objects, $ontologyRid };
+export {
+  $Actions,
+  $Interfaces,
+  $Objects,
+  $ontologyRid,
+  CYBERNETICS_FEEDBACK_MAX_OBSERVATION_AGE_MS,
+  CYBERNETICS_FEEDBACK_MAX_STARTS_WHEN_HELD,
+  CYBERNETICS_FEEDBACK_POLICY_SCOPE,
+  CYBERNETICS_FEEDBACK_SCHEMA,
+  CYBERNETICS_FEEDBACK_SCOPE,
+  CYBERNETICS_FEEDBACK_STABILITY_PRODUCT_LIMIT,
+  CYBERNETICS_FEEDBACK_VERSION,
+  FORBIDDEN_WELLBECOMING_FIELD_TOKENS,
+  VSM_LAYERS,
+  buildCyberneticsEvaluationActionParams,
+  evaluateCyberneticsFeedback,
+};
+export type {
+  CyberneticsDecision,
+  CyberneticsEvaluationActionParamsOptions,
+  CyberneticsFeedbackInput,
+  CyberneticsFeedbackResult,
+  LoopPolarity,
+  MeasurementState,
+  RewardGovernanceInput,
+  RewardGovernanceStatus,
+  StabilityStatus,
+  VarietyStatus,
+  VsmLayer,
+  WellbecomingBoundaryStatus,
+  WellbecomingSlowdownInput,
+};
 
 export interface ActionReceipt {
   readonly actionApiName: ActionApiName;
@@ -96,6 +153,40 @@ export function createDomainOsdkRuntime() {
 
   const localClient: Client = createClient("http://127.0.0.1:0", $ontologyRid, async () => "local-inprocess");
 
+  function assertProposalOnlyCyberneticsParams(params: Record<string, unknown>): void {
+    if (params.schemaVersion !== CYBERNETICS_FEEDBACK_SCHEMA) {
+      throw new Error(
+        `Cybernetics schema violation: expected "${CYBERNETICS_FEEDBACK_SCHEMA}"`,
+      );
+    }
+    if (params.proposalOnly !== true) {
+      throw new Error("Cybernetics authority violation: proposalOnly must be true");
+    }
+    if (params.grantsAuthority !== false) {
+      throw new Error("Cybernetics authority violation: grantsAuthority must be false");
+    }
+    if (params.dataEqualsAuthority !== false) {
+      throw new Error("Cybernetics authority violation: dataEqualsAuthority must be false");
+    }
+    if (params.maxStartsWhenHeld !== CYBERNETICS_FEEDBACK_MAX_STARTS_WHEN_HELD) {
+      throw new Error("Cybernetics authority violation: maxStartsWhenHeld must be 0");
+    }
+    if (params.preserveValidTrees !== true) {
+      throw new Error("Cybernetics gate violation: preserveValidTrees must be true");
+    }
+    if (
+      params.decision === "hold" ||
+      params.decision === "revert-baseline" ||
+      params.decision === "fail-closed-block"
+    ) {
+      if (params.proposedDelta !== 0 || params.maxStartsProposal !== 0) {
+        throw new Error(
+          `Cybernetics gate violation: decision "${params.decision}" requires proposedDelta=0 and maxStartsProposal=0`,
+        );
+      }
+    }
+  }
+
   function executeAction(
     actionApiName: ActionApiName,
     mode: ExecutionMode,
@@ -107,6 +198,9 @@ export function createDomainOsdkRuntime() {
     }
     try {
       assertGreenCrossSafe(params);
+      if (actionApiName === "record-cybernetics-feedback-evaluation") {
+        assertProposalOnlyCyberneticsParams(params);
+      }
     } catch (err) {
       return { ok: false, reason: err instanceof Error ? err.message : String(err) };
     }

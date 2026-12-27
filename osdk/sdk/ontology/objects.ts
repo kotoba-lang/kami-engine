@@ -1,4 +1,6 @@
 export { AdapterTarget } from './objects/AdapterTarget.js';
+export { CyberneticsFeedbackEvaluation } from './objects/CyberneticsFeedbackEvaluation.js';
+export { CyberneticsFeedbackLoop } from './objects/CyberneticsFeedbackLoop.js';
 export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
 export { KamiArchitectureDecision } from './objects/KamiArchitectureDecision.js';
 export { KamiContractArtifact } from './objects/KamiContractArtifact.js';

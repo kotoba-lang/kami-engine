@@ -66,6 +66,24 @@
     (:invariant "A migration entry cannot reach the complete phase unless isVerified is true and evidence files exist in docs/evidence/.")
     (:meaning "Migration Tracker"))
 
+  (class :kami-engine-ontology/CyberneticsFeedbackLoop
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact])
+    (:verification-state :confirmed)
+    (:primary-key :kami-engine-ontology/loopId)
+    (:required [:kami-engine-ontology/loopId :kami-engine-ontology/schemaVersion :kami-engine-ontology/initiativeScope :kami-engine-ontology/contractId :kami-engine-ontology/vsmLayer :kami-engine-ontology/proposalOnly :kami-engine-ontology/grantsAuthority :kami-engine-ontology/dataEqualsAuthority :kami-engine-ontology/maxStartsWhenHeld])
+    (:invariant "Proposal-only feedback-loop configuration under awai.cybernetics-feedback.v1; Data != Authority, grantsAuthority must be false, maxStartsWhenHeld must be 0, and unmeasured delaySteps/loopGain stay strings rather than 0.")
+    (:meaning "Cybernetics Negative-Feedback Loop"))
+
+  (class :kami-engine-ontology/CyberneticsFeedbackEvaluation
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact])
+    (:verification-state :confirmed)
+    (:primary-key :kami-engine-ontology/evaluationId)
+    (:required [:kami-engine-ontology/evaluationId :kami-engine-ontology/schemaVersion :kami-engine-ontology/loopId :kami-engine-ontology/contractId :kami-engine-ontology/decision :kami-engine-ontology/stabilityStatus :kami-engine-ontology/varietyStatus :kami-engine-ontology/rewardGovernanceStatus :kami-engine-ontology/wellbecomingBoundaryStatus :kami-engine-ontology/proposalOnly :kami-engine-ontology/grantsAuthority :kami-engine-ontology/dataEqualsAuthority :kami-engine-ontology/maxStartsWhenHeld :kami-engine-ontology/preserveValidTrees])
+    (:invariant "Proposal-only negative-feedback evaluation under awai.cybernetics-feedback.v1; hold/revert-baseline/fail-closed-block require proposedDelta=0 and maxStartsProposal=0 without clearing valid 4-tree records.")
+    (:meaning "Cybernetics Feedback Evaluation"))
+
   (relation :kami-engine-ontology/adapterConsumesFixture
     (:from :kami-engine-ontology/AdapterTarget)
     (:to :kami-engine-ontology/KamiSceneFixture)
@@ -90,6 +108,16 @@
     (:from :kami-engine-ontology/KamiGameScript)
     (:to :kami-engine-ontology/KamiContractArtifact)
     (:foreign-key :kami-engine-ontology/scriptId))
+
+  (relation :kami-engine-ontology/contractGovernsCyberneticsLoop
+    (:from :kami-engine-ontology/KamiContractArtifact)
+    (:to :kami-engine-ontology/CyberneticsFeedbackLoop)
+    (:foreign-key :kami-engine-ontology/contractId))
+
+  (relation :kami-engine-ontology/cyberneticsLoopHasEvaluation
+    (:from :kami-engine-ontology/CyberneticsFeedbackLoop)
+    (:to :kami-engine-ontology/CyberneticsFeedbackEvaluation)
+    (:foreign-key :kami-engine-ontology/loopId))
 
   (cross-relation :kami-engine-ontology/kamiEngineOntologyToRepositoryAnchor
     (:from :kami-engine-ontology/KamiSceneFixture)
@@ -132,5 +160,11 @@
     (:execution-protocol :validate-only-then-execute)
     (:authority :none-data-only)
     (:meaning "Mark an ADR as deprecated or superseded when a newer decision replaces it, recording the replacement relationship."))
+
+  (action :kami-engine-ontology/record-cybernetics-feedback-evaluation
+    (:target :kami-engine-ontology/CyberneticsFeedbackEvaluation)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Record a proposal-only awai.cybernetics-feedback.v1 negative-feedback evaluation; grantsAuthority is false, dataEqualsAuthority is false, maxStartsWhenHeld is 0."))
 
 )

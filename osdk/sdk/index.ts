@@ -2,6 +2,7 @@ export {
   deprecateArchitectureDecision,
   markFixtureParityTested,
   promoteMigrationPhase,
+  recordCyberneticsFeedbackEvaluation,
   registerAdapterTarget,
   verifyContractConsistency,
 } from './ontology/actions.js';
@@ -12,6 +13,8 @@ export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
   AdapterTarget,
+  CyberneticsFeedbackEvaluation,
+  CyberneticsFeedbackLoop,
   RepositoryAnchor,
   KamiArchitectureDecision,
   KamiContractArtifact,
